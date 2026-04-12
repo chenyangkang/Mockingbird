@@ -65,14 +65,11 @@ def render_setup_help() -> None:
 
 def render_cross_links() -> None:
     prediction_url = get_prediction_app_url()
-    left, right = st.columns([2, 1])
-    with left:
-        st.caption("Want to test the current model before or after you contribute?")
-    with right:
-        if prediction_url:
-            st.link_button("Try Prediction App", prediction_url, use_container_width=True)
-        else:
-            st.caption("Set `prediction_app_url` in secrets to show the public prediction link.")
+    if prediction_url:
+        st.info(f"Want to test the current model before or after you contribute? [Open the prediction app]({prediction_url})")
+        st.caption(f"Prediction app: {prediction_url}")
+    else:
+        st.warning("Set `prediction_app_url` in secrets to show the public prediction link.")
 
 
 def render_contribution_form() -> None:

@@ -89,14 +89,14 @@ def render_predictions(result: dict) -> None:
 
 def render_cross_links() -> None:
     contribution_url = get_contribution_app_url()
-    left, right = st.columns([2, 1])
-    with left:
-        st.caption("Want to help improve the model with your own imitation recordings?")
-    with right:
-        if contribution_url:
-            st.link_button("Contribute A Recording", contribution_url, use_container_width=True)
-        else:
-            st.caption("Set `contribution_app_url` in secrets to show the public contribution link.")
+    if contribution_url:
+        st.info(
+            f"Want to help improve the model with your own imitation recordings? "
+            f"[Open the contribution app]({contribution_url})"
+        )
+        st.caption(f"Contribution app: {contribution_url}")
+    else:
+        st.warning("Set `contribution_app_url` in secrets to show the public contribution link.")
 
 
 def main() -> None:
@@ -136,7 +136,7 @@ def main() -> None:
         st.metric("Human Mimic Top-5", "N/A" if top5 is None else f"{top5:.1%}")
         st.caption(f"Reference classes: {', '.join(artifact['class_names'])}")
         if contribution_url := get_contribution_app_url():
-            st.link_button("Submit Your Imitation", contribution_url, use_container_width=True)
+            st.markdown(f"[Submit your imitation]({contribution_url})")
 
     record_clip = st.audio_input("Record a short imitation")
     uploaded_clip = st.file_uploader(
