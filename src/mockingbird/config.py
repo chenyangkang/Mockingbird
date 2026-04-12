@@ -1,0 +1,56 @@
+from pathlib import Path
+
+PROJECT_ROOT = Path(__file__).resolve().parents[2]
+DATA_DIR = PROJECT_ROOT / "data"
+RAW_DATA_DIR = DATA_DIR / "raw"
+PROCESSED_DATA_DIR = DATA_DIR / "processed"
+HUMAN_MIMICS_DIR = DATA_DIR / "human_mimics"
+HUMAN_MIMICS_METADATA_PATH = HUMAN_MIMICS_DIR / "metadata.csv"
+ARTIFACTS_DIR = PROJECT_ROOT / "artifacts"
+SPECIES_CSV_PATH = DATA_DIR / "species.csv"
+MODEL_PATH = ARTIFACTS_DIR / "mockingbird_sequence.pt"
+METRICS_PATH = ARTIFACTS_DIR / "training_metrics.json"
+LOCAL_SECRETS_PATH = PROJECT_ROOT / ".mockingbird" / "secrets.toml"
+STREAMLIT_SECRETS_PATH = PROJECT_ROOT / ".streamlit" / "secrets.toml"
+
+SAMPLE_RATE = 22_050
+CLIP_SECONDS = 3.0
+CLIP_HOP_SECONDS = 1.5
+MIN_ACTIVE_SECONDS = 1.0
+N_MELS = 64
+N_MFCC = 20
+N_FFT = 2_048
+HOP_LENGTH = 512
+MAX_REFERENCE_SECONDS = 30.0
+SEED = 42
+PHRASE_MIN_SECONDS = 0.35
+PHRASE_MAX_SECONDS = 8.0
+PHRASE_MERGE_GAP_SECONDS = 0.25
+MAX_PHRASES = 12
+MAX_MEL_FRAMES = 192
+MAX_NOTE_TOKENS = 48
+NOTE_FEATURE_DIM = 7
+PHRASE_FEATURE_DIM = 3
+MODEL_DIM = 128
+NOTE_MODEL_DIM = 64
+TRANSFORMER_LAYERS = 2
+TRANSFORMER_HEADS = 4
+DROPOUT = 0.15
+TRAIN_EPOCHS = 12
+BATCH_SIZE = 12
+LEARNING_RATE = 3e-4
+WEIGHT_DECAY = 1e-4
+MIMIC_SAMPLE_WEIGHT = 3.0
+EARLY_STOPPING_PATIENCE = 4
+
+XC_API_URL = "https://xeno-canto.org/api/3/recordings"
+XC_API_KEY_ENV = "XENO_CANTO_API_KEY"
+ALLOWED_LICENSE_SNIPPETS = (
+    "/licenses/by/4.0/",
+    "/licenses/by-sa/4.0/",
+    "/publicdomain/zero/1.0/",
+)
+NONCOMMERCIAL_LICENSE_SNIPPETS = (
+    "/licenses/by-nc/4.0/",
+    "/licenses/by-nc-sa/4.0/",
+)

@@ -1,0 +1,76 @@
+{
+  "trained_at": "2026-04-12T20:13:38.411519+00:00",
+  "device": "mps",
+  "validation_domain": "human_mimics_only",
+  "n_train_bird_recordings": 200,
+  "n_train_mimic_recordings": 28,
+  "n_val_mimic_recordings": 10,
+  "n_train_recording_examples": 228,
+  "n_val_recording_examples": 10,
+  "avg_train_phrases_per_recording": 3.1403508771929824,
+  "avg_val_phrases_per_recording": 2.1,
+  "train_source_counts": {
+    "bird_reference": 200,
+    "human_mimic": 28
+  },
+  "train_recording_counts": {
+    "American Robin": 24,
+    "Northern Cardinal": 23,
+    "Blue Jay": 21,
+    "Mourning Dove": 22,
+    "Black-capped Chickadee": 24,
+    "Carolina Wren": 25,
+    "Red-winged Blackbird": 21,
+    "American Crow": 23,
+    "House Sparrow": 22,
+    "Downy Woodpecker": 23
+  },
+  "val_recording_counts": {
+    "Northern Cardinal": 1,
+    "American Robin": 1,
+    "Blue Jay": 1,
+    "Mourning Dove": 1,
+    "Black-capped Chickadee": 1,
+    "Carolina Wren": 1,
+    "Red-winged Blackbird": 1,
+    "American Crow": 1,
+    "House Sparrow": 1,
+    "Downy Woodpecker": 1
+  },
+  "human_mimic_val_top1_accuracy": 0.10000000149011612,
+  "human_mimic_val_top3_accuracy": 0.4000000059604645,
+  "human_mimic_val_top5_accuracy": 0.6000000238418579,
+  "human_mimic_val_loss": 2.3025532245635985,
+  "epochs_trained": 4,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 2.3173358691366097,
+      "human_mimic_val_top1": 0.10000000149011612,
+      "human_mimic_val_top3": 0.20000000298023224,
+      "human_mimic_val_top5": 0.6000000238418579
+    },
+    {
+      "epoch": 2,
+      "train_loss": 2.3200591196093643,
+      "human_mimic_val_top1": 0.10000000149011612,
+      "human_mimic_val_top3": 0.30000001192092896,
+      "human_mimic_val_top5": 0.6000000238418579
+    },
+    {
+      "epoch": 3,
+      "train_loss": 2.315328234120419,
+      "human_mimic_val_top1": 0.10000000149011612,
+      "human_mimic_val_top3": 0.4000000059604645,
+      "human_mimic_val_top5": 0.6000000238418579
+    },
+    {
+      "epoch": 4,
+      "train_loss": 2.273649422745956,
+      "human_mimic_val_top1": 0.20000000298023224,
+      "human_mimic_val_top3": 0.30000001192092896,
+      "human_mimic_val_top5": 0.699999988079071
+    }
+  ],
+  "notes": "Hierarchical PyTorch model trained on bird references plus human mimic train split; validated only on held-out human mimic recordings."
+}
