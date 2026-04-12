@@ -6,9 +6,12 @@ from pathlib import Path
 import tomllib
 
 from mockingbird.config import (
+    CONTRIBUTION_APP_URL_ENV,
     DEFAULT_SUPABASE_BUCKET,
     DEFAULT_SUPABASE_TABLE,
     LOCAL_SECRETS_PATH,
+    PREDICTION_APP_URL_ENV,
+    SUPABASE_SECRET_KEY_ENV,
     STREAMLIT_SECRETS_PATH,
     SUPABASE_BUCKET_ENV,
     SUPABASE_SERVICE_ROLE_KEY_ENV,
@@ -63,9 +66,53 @@ def save_xeno_canto_api_key(value: str, destination: Path = LOCAL_SECRETS_PATH) 
     return destination
 
 
+def save_supabase_settings(
+    *,
+    url: str,
+    secret_key: str,
+    bucket: str = DEFAULT_SUPABASE_BUCKET,
+    table: str = DEFAULT_SUPABASE_TABLE,
+    destination: Path = LOCAL_SECRETS_PATH,
+) -> Path:
+    destination.parent.mkdir(parents=True, exist_ok=True)
+    existing = _load_toml(destination)
+
+    xeno_canto_api_key = ""
+    direct_xc = existing.get("xeno_canto_api_key")
+    if isinstance(direct_xc, str) and direct_xc.strip():
+        xeno_canto_api_key = direct_xc.strip()
+    else:
+        secrets_section = existing.get("secrets", {})
+        if isinstance(secrets_section, dict):
+            nested_xc = secrets_section.get("xeno_canto_api_key")
+            if isinstance(nested_xc, str) and nested_xc.strip():
+                xeno_canto_api_key = nested_xc.strip()
+
+    lines = [
+        "# Local secrets for Mockingbird.",
+        "# This file is gitignored.",
+    ]
+    if xeno_canto_api_key:
+        lines.append(f'xeno_canto_api_key = "{xeno_canto_api_key}"')
+    lines.extend(
+        [
+            "[supabase]",
+            f'supabase_url = "{url.strip()}"',
+            f'supabase_secret_key = "{secret_key.strip()}"',
+            f'supabase_bucket = "{bucket.strip()}"',
+            f'supabase_table = "{table.strip()}"',
+        ]
+    )
+    destination.write_text("\n".join(lines) + "\n", encoding="utf-8")
+    return destination
+
+
 def get_supabase_settings() -> SupabaseSettings | None:
     url = _get_secret_value("supabase_url", SUPABASE_URL_ENV)
-    service_role_key = _get_secret_value("supabase_service_role_key", SUPABASE_SERVICE_ROLE_KEY_ENV)
+    service_role_key = (
+        _get_secret_value("supabase_secret_key", SUPABASE_SECRET_KEY_ENV)
+        or _get_secret_value("supabase_service_role_key", SUPABASE_SERVICE_ROLE_KEY_ENV)
+    )
     if not url or not service_role_key:
         return None
 
@@ -87,10 +134,21 @@ def get_streamlit_secret_example() -> str:
     return (
         '[supabase]\n'
         'supabase_url = "https://YOUR_PROJECT.supabase.co"\n'
-        'supabase_service_role_key = "YOUR_SERVICE_ROLE_KEY"\n'
+        'supabase_secret_key = "YOUR_SECRET_KEY"\n'
         f'supabase_bucket = "{DEFAULT_SUPABASE_BUCKET}"\n'
         f'supabase_table = "{DEFAULT_SUPABASE_TABLE}"\n'
+        '\n'
+        'prediction_app_url = "https://YOUR-PREDICTION-APP.streamlit.app"\n'
+        'contribution_app_url = "https://YOUR-CONTRIBUTION-APP.streamlit.app"\n'
     )
+
+
+def get_prediction_app_url() -> str | None:
+    return _get_secret_value("prediction_app_url", PREDICTION_APP_URL_ENV)
+
+
+def get_contribution_app_url() -> str | None:
+    return _get_secret_value("contribution_app_url", CONTRIBUTION_APP_URL_ENV)
 
 
 def _get_secret_value(key: str, env_name: str) -> str | None:

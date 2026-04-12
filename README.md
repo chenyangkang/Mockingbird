@@ -162,9 +162,12 @@ To accept public imitation uploads on Streamlit Community Cloud, use `contribute
 ```toml
 [supabase]
 supabase_url = "https://YOUR_PROJECT.supabase.co"
-supabase_service_role_key = "YOUR_SERVICE_ROLE_KEY"
+supabase_secret_key = "YOUR_SECRET_KEY"
 supabase_bucket = "mimic-audio"
 supabase_table = "mimic_submissions"
+
+prediction_app_url = "https://YOUR-PREDICTION-APP.streamlit.app"
+contribution_app_url = "https://YOUR-CONTRIBUTION-APP.streamlit.app"
 ```
 
 The contribution app stores uploaded audio files in Supabase Storage and submission metadata in the `mimic_submissions` table. Keep `collector_app.py` private for training and local admin work.
@@ -176,6 +179,11 @@ python scripts/sync_supabase_contributions.py --review-status approved
 ```
 
 That command downloads consented submissions into `data/human_mimics/supabase_imports/` and writes a training-ready CSV at `data/human_mimics/supabase_imports.csv`.
+
+After that, `python train.py` will automatically include both:
+
+- your local/private `data/human_mimics/metadata.csv`
+- synced public `data/human_mimics/supabase_imports.csv`
 
 ## Model approach
 

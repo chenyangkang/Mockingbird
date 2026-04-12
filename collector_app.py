@@ -16,7 +16,7 @@ from mockingbird.collection import (
     save_mimic_example,
     save_reference_upload,
 )
-from mockingbird.config import HUMAN_MIMICS_METADATA_PATH, METRICS_PATH, MODEL_PATH, RAW_DATA_DIR
+from mockingbird.config import HUMAN_MIMICS_METADATA_PATH, METRICS_PATH, MODEL_PATH, RAW_DATA_DIR, SUPABASE_IMPORTS_METADATA_PATH
 from mockingbird.inference import load_artifact
 from mockingbird.species import load_species, species_lookup
 
@@ -143,7 +143,9 @@ def render_training_workspace() -> None:
     st.subheader("Train Or Refresh Model")
 
     downloaded_rows = read_csv_rows(RAW_DATA_DIR / "downloads.csv")
-    mimic_rows = read_csv_rows(HUMAN_MIMICS_METADATA_PATH)
+    local_mimic_rows = read_csv_rows(HUMAN_MIMICS_METADATA_PATH)
+    imported_mimic_rows = read_csv_rows(SUPABASE_IMPORTS_METADATA_PATH)
+    mimic_rows = local_mimic_rows + imported_mimic_rows
     downloaded_counts = Counter(row["common_name"] for row in downloaded_rows)
     mimic_counts = Counter(row["species_common_name"] for row in mimic_rows)
 
@@ -167,6 +169,9 @@ def render_training_workspace() -> None:
         st.dataframe(
             pd.DataFrame([{"species": key, "mimic_rows": value} for key, value in sorted(mimic_counts.items())]),
             use_container_width=True,
+        )
+        st.caption(
+            f"Includes {len(local_mimic_rows)} local/private examples and {len(imported_mimic_rows)} synced public contributions."
         )
 
     augmentations = st.slider("Mimic-style augmentations per clip", min_value=0, max_value=5, value=2)

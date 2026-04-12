@@ -6,6 +6,7 @@ import streamlit as st
 from mockingbird.audio import build_spectrogram_figure, build_waveform_figure, load_audio
 from mockingbird.config import MODEL_PATH, SAMPLE_RATE
 from mockingbird.inference import load_artifact, predict_from_source
+from mockingbird.settings import get_contribution_app_url
 
 
 st.set_page_config(
@@ -86,6 +87,18 @@ def render_predictions(result: dict) -> None:
         )
 
 
+def render_cross_links() -> None:
+    contribution_url = get_contribution_app_url()
+    left, right = st.columns([2, 1])
+    with left:
+        st.caption("Want to help improve the model with your own imitation recordings?")
+    with right:
+        if contribution_url:
+            st.link_button("Contribute A Recording", contribution_url, use_container_width=True)
+        else:
+            st.caption("Set `contribution_app_url` in secrets to show the public contribution link.")
+
+
 def main() -> None:
     inject_styles()
     st.markdown(
@@ -99,6 +112,7 @@ def main() -> None:
         """,
         unsafe_allow_html=True,
     )
+    render_cross_links()
 
     artifact = load_model()
     if artifact is None:
@@ -121,6 +135,8 @@ def main() -> None:
         st.metric("Human Mimic Top-3", "N/A" if top3 is None else f"{top3:.1%}")
         st.metric("Human Mimic Top-5", "N/A" if top5 is None else f"{top5:.1%}")
         st.caption(f"Reference classes: {', '.join(artifact['class_names'])}")
+        if contribution_url := get_contribution_app_url():
+            st.link_button("Submit Your Imitation", contribution_url, use_container_width=True)
 
     record_clip = st.audio_input("Record a short imitation")
     uploaded_clip = st.file_uploader(

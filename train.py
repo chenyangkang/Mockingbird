@@ -30,6 +30,7 @@ from mockingbird.config import (
     RAW_DATA_DIR,
     SAMPLE_RATE,
     SEED,
+    SUPABASE_IMPORTS_METADATA_PATH,
     TRAIN_EPOCHS,
     TRANSFORMER_HEADS,
     TRANSFORMER_LAYERS,
@@ -43,7 +44,13 @@ from mockingbird.species import load_species
 def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser(description="Train the Mockingbird hierarchical sequence model.")
     parser.add_argument("--metadata", type=Path, default=RAW_DATA_DIR / "downloads.csv")
-    parser.add_argument("--mimic-metadata", type=Path, default=HUMAN_MIMICS_METADATA_PATH)
+    parser.add_argument(
+        "--mimic-metadata",
+        type=Path,
+        nargs="*",
+        default=[HUMAN_MIMICS_METADATA_PATH, SUPABASE_IMPORTS_METADATA_PATH],
+        help="One or more mimic metadata CSVs. By default, local and synced Supabase imports are both included.",
+    )
     parser.add_argument("--output", type=Path, default=MODEL_PATH)
     parser.add_argument("--metrics-out", type=Path, default=METRICS_PATH)
     parser.add_argument("--augmentations", type=int, default=2)
@@ -81,20 +88,31 @@ def load_download_rows(path: Path) -> list[dict[str, str]]:
     return [{**row, "source": "bird_reference"} for row in rows if Path(row["local_path"]).exists()]
 
 
-def load_mimic_rows(path: Path) -> list[dict[str, str]]:
-    if not path.exists():
-        return []
-    with path.open("r", encoding="utf-8", newline="") as handle:
-        raw_rows = list(csv.DictReader(handle))
-    return [
-        {
-            "common_name": row["species_common_name"],
-            "local_path": row["mimic_path"],
-            "source": "human_mimic",
-        }
-        for row in raw_rows
-        if Path(row["mimic_path"]).exists()
-    ]
+def load_mimic_rows(paths: list[Path]) -> list[dict[str, str]]:
+    combined_rows: list[dict[str, str]] = []
+    seen_keys: set[tuple[str, str]] = set()
+    for path in paths:
+        if not path.exists():
+            continue
+        with path.open("r", encoding="utf-8", newline="") as handle:
+            raw_rows = list(csv.DictReader(handle))
+        for row in raw_rows:
+            local_path = row.get("mimic_path", "")
+            common_name = row.get("species_common_name", "")
+            if not local_path or not common_name or not Path(local_path).exists():
+                continue
+            dedupe_key = (common_name, local_path)
+            if dedupe_key in seen_keys:
+                continue
+            seen_keys.add(dedupe_key)
+            combined_rows.append(
+                {
+                    "common_name": common_name,
+                    "local_path": local_path,
+                    "source": row.get("source", "human_mimic") or "human_mimic",
+                }
+            )
+    return combined_rows
 
 
 def split_recordings(rows: list[dict[str, str]], seed: int = SEED) -> tuple[list[dict[str, str]], list[dict[str, str]]]:

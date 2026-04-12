@@ -12,7 +12,7 @@ from mockingbird.contributions import (
     save_public_contribution,
     supabase_store_available,
 )
-from mockingbird.settings import get_streamlit_secret_example
+from mockingbird.settings import get_prediction_app_url, get_streamlit_secret_example
 from mockingbird.species import load_species, species_lookup
 
 
@@ -61,6 +61,18 @@ def render_setup_help() -> None:
         "Also create the `mimic_submissions` table in Supabase using the SQL file in "
         "`supabase/mimic_submissions.sql`."
     )
+
+
+def render_cross_links() -> None:
+    prediction_url = get_prediction_app_url()
+    left, right = st.columns([2, 1])
+    with left:
+        st.caption("Want to test the current model before or after you contribute?")
+    with right:
+        if prediction_url:
+            st.link_button("Try Prediction App", prediction_url, use_container_width=True)
+        else:
+            st.caption("Set `prediction_app_url` in secrets to show the public prediction link.")
 
 
 def render_contribution_form() -> None:
@@ -178,6 +190,7 @@ def main() -> None:
         """,
         unsafe_allow_html=True,
     )
+    render_cross_links()
 
     if not supabase_store_available():
         render_setup_help()
