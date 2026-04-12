@@ -1,9 +1,10 @@
 # Mockingbird
 
-Mockingbird is a **minimum viable bird-call imitation app** with two separate Streamlit entrypoints:
+Mockingbird is a **minimum viable bird-call imitation app** with separate Streamlit entrypoints for prediction, admin, and public contribution:
 
 - a public prediction app for end users
 - a private collection/training app for admins
+- an optional public contribution app for citizen-science uploads backed by Supabase
 
 This first version is intentionally narrow:
 
@@ -30,12 +31,14 @@ This first version is intentionally narrow:
 ## Repo layout
 
 - `streamlit_app.py`: public prediction app
+- `contribute_app.py`: public citizen-science contribution app
 - `collector_app.py`: private collection + training app
 - `train.py`: trains the sequence model and writes a PyTorch checkpoint
 - `scripts/download_xeno_canto.py`: downloads a small, attribution-aware dataset
 - `src/mockingbird/`: reusable app, audio, feature, and inference code
 - `data/species.csv`: the MVP species list and UI hints
 - `artifacts/`: trained PyTorch checkpoint + metrics
+- `supabase/mimic_submissions.sql`: one-time schema setup for the public contribution app
 
 ## Quickstart
 
@@ -89,6 +92,12 @@ Run the private collection/training app:
 streamlit run collector_app.py
 ```
 
+Run the public citizen-science contribution app:
+
+```bash
+streamlit run contribute_app.py
+```
+
 ## Streamlit deployment
 
 This repo is set up for Streamlit Community Cloud:
@@ -99,6 +108,8 @@ This repo is set up for Streamlit Community Cloud:
 4. If you want larger uploads, adjust `.streamlit/config.toml`.
 
 Keep `collector_app.py` private and run it only locally or in an internal deployment.
+
+If you want a public contribution portal as well, deploy a second Streamlit app from the same repo using `contribute_app.py` as the entrypoint.
 
 ## Collecting a human imitation dataset
 
@@ -139,6 +150,32 @@ python -m mockingbird.cli set-xc-key your_key_here
 This writes a gitignored file at `.mockingbird/secrets.toml`.
 
 If you prefer, the package will also read `.streamlit/secrets.toml` and the `XENO_CANTO_API_KEY` environment variable.
+
+## Supabase contribution backend
+
+To accept public imitation uploads on Streamlit Community Cloud, use `contribute_app.py` with Supabase.
+
+1. Create a Supabase project.
+2. Run the SQL in `supabase/mimic_submissions.sql`.
+3. In the Streamlit app settings for `contribute_app.py`, add secrets like:
+
+```toml
+[supabase]
+supabase_url = "https://YOUR_PROJECT.supabase.co"
+supabase_service_role_key = "YOUR_SERVICE_ROLE_KEY"
+supabase_bucket = "mimic-audio"
+supabase_table = "mimic_submissions"
+```
+
+The contribution app stores uploaded audio files in Supabase Storage and submission metadata in the `mimic_submissions` table. Keep `collector_app.py` private for training and local admin work.
+
+To pull approved public contributions back into your local training folder:
+
+```bash
+python scripts/sync_supabase_contributions.py --review-status approved
+```
+
+That command downloads consented submissions into `data/human_mimics/supabase_imports/` and writes a training-ready CSV at `data/human_mimics/supabase_imports.csv`.
 
 ## Model approach
 
