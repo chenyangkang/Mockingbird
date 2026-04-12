@@ -1,29 +1,30 @@
 {
-  "trained_at": "2026-04-12T20:13:38.411519+00:00",
+  "trained_at": "2026-04-12T22:12:30.060350+00:00",
   "device": "mps",
   "validation_domain": "human_mimics_only",
   "n_train_bird_recordings": 200,
-  "n_train_mimic_recordings": 28,
+  "n_train_mimic_recordings": 29,
   "n_val_mimic_recordings": 10,
-  "n_train_recording_examples": 228,
+  "n_train_recording_examples": 687,
   "n_val_recording_examples": 10,
-  "avg_train_phrases_per_recording": 3.1403508771929824,
-  "avg_val_phrases_per_recording": 2.1,
+  "avg_train_phrases_per_recording": 1.9388646288209608,
+  "avg_val_phrases_per_recording": 2.0,
   "train_source_counts": {
-    "bird_reference": 200,
-    "human_mimic": 28
+    "bird_reference": 600,
+    "human_mimic": 84,
+    "streamlit_contribute_app": 3
   },
   "train_recording_counts": {
-    "American Robin": 24,
-    "Northern Cardinal": 23,
-    "Blue Jay": 21,
-    "Mourning Dove": 22,
-    "Black-capped Chickadee": 24,
-    "Carolina Wren": 25,
-    "Red-winged Blackbird": 21,
-    "American Crow": 23,
-    "House Sparrow": 22,
-    "Downy Woodpecker": 23
+    "American Robin": 72,
+    "Northern Cardinal": 69,
+    "Blue Jay": 63,
+    "Mourning Dove": 66,
+    "Black-capped Chickadee": 72,
+    "Carolina Wren": 75,
+    "Red-winged Blackbird": 63,
+    "American Crow": 72,
+    "House Sparrow": 66,
+    "Downy Woodpecker": 69
   },
   "val_recording_counts": {
     "Northern Cardinal": 1,
@@ -37,39 +38,88 @@
     "House Sparrow": 1,
     "Downy Woodpecker": 1
   },
-  "human_mimic_val_top1_accuracy": 0.10000000149011612,
-  "human_mimic_val_top3_accuracy": 0.4000000059604645,
-  "human_mimic_val_top5_accuracy": 0.6000000238418579,
-  "human_mimic_val_loss": 2.3025532245635985,
-  "epochs_trained": 4,
+  "human_mimic_val_top1_accuracy": 0.20000000298023224,
+  "human_mimic_val_top3_accuracy": 0.8999999761581421,
+  "human_mimic_val_top5_accuracy": 0.8999999761581421,
+  "human_mimic_val_loss": 1.7523778676986694,
+  "epochs_trained": 11,
   "history": [
     {
       "epoch": 1,
-      "train_loss": 2.3173358691366097,
+      "train_loss": 2.315549588099317,
       "human_mimic_val_top1": 0.10000000149011612,
-      "human_mimic_val_top3": 0.20000000298023224,
-      "human_mimic_val_top5": 0.6000000238418579
+      "human_mimic_val_top3": 0.30000001192092896,
+      "human_mimic_val_top5": 0.5
     },
     {
       "epoch": 2,
-      "train_loss": 2.3200591196093643,
-      "human_mimic_val_top1": 0.10000000149011612,
+      "train_loss": 2.313902939250896,
+      "human_mimic_val_top1": 0.20000000298023224,
       "human_mimic_val_top3": 0.30000001192092896,
-      "human_mimic_val_top5": 0.6000000238418579
+      "human_mimic_val_top5": 0.5
     },
     {
       "epoch": 3,
-      "train_loss": 2.315328234120419,
+      "train_loss": 2.2882135861825734,
       "human_mimic_val_top1": 0.10000000149011612,
-      "human_mimic_val_top3": 0.4000000059604645,
+      "human_mimic_val_top3": 0.30000001192092896,
       "human_mimic_val_top5": 0.6000000238418579
     },
     {
       "epoch": 4,
-      "train_loss": 2.273649422745956,
-      "human_mimic_val_top1": 0.20000000298023224,
-      "human_mimic_val_top3": 0.30000001192092896,
+      "train_loss": 2.239013302274146,
+      "human_mimic_val_top1": 0.30000001192092896,
+      "human_mimic_val_top3": 0.6000000238418579,
+      "human_mimic_val_top5": 0.800000011920929
+    },
+    {
+      "epoch": 5,
+      "train_loss": 2.181607679508659,
+      "human_mimic_val_top1": 0.30000001192092896,
+      "human_mimic_val_top3": 0.6000000238418579,
+      "human_mimic_val_top5": 0.800000011920929
+    },
+    {
+      "epoch": 6,
+      "train_loss": 2.174625749671303,
+      "human_mimic_val_top1": 0.30000001192092896,
+      "human_mimic_val_top3": 0.5,
       "human_mimic_val_top5": 0.699999988079071
+    },
+    {
+      "epoch": 7,
+      "train_loss": 2.0628378797306244,
+      "human_mimic_val_top1": 0.20000000298023224,
+      "human_mimic_val_top3": 0.8999999761581421,
+      "human_mimic_val_top5": 0.8999999761581421
+    },
+    {
+      "epoch": 8,
+      "train_loss": 2.0141120196429925,
+      "human_mimic_val_top1": 0.20000000298023224,
+      "human_mimic_val_top3": 0.4000000059604645,
+      "human_mimic_val_top5": 0.8999999761581421
+    },
+    {
+      "epoch": 9,
+      "train_loss": 1.9998102219344227,
+      "human_mimic_val_top1": 0.4000000059604645,
+      "human_mimic_val_top3": 0.699999988079071,
+      "human_mimic_val_top5": 1.0
+    },
+    {
+      "epoch": 10,
+      "train_loss": 1.9509489853829796,
+      "human_mimic_val_top1": 0.20000000298023224,
+      "human_mimic_val_top3": 0.4000000059604645,
+      "human_mimic_val_top5": 0.800000011920929
+    },
+    {
+      "epoch": 11,
+      "train_loss": 1.9267013177080445,
+      "human_mimic_val_top1": 0.20000000298023224,
+      "human_mimic_val_top3": 0.5,
+      "human_mimic_val_top5": 0.800000011920929
     }
   ],
   "notes": "Hierarchical PyTorch model trained on bird references plus human mimic train split; validated only on held-out human mimic recordings."
