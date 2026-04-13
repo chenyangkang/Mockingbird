@@ -15,6 +15,10 @@ This first version is intentionally narrow:
 - trained on bird-reference audio plus human mimic audio
 - evaluated on held-out human mimic recordings only
 
+## Disclaimer
+
+This is a vibe-coding project currently under development.
+
 ## Included species
 
 - American Robin
