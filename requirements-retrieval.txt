@@ -1,0 +1,7 @@
+-r requirements.txt
+ai-edge-litert==2.4.1
+birdnetlib==0.18.1
+h5py==3.16.0
+scikit-learn==1.6.1
+pytest>=8
+av==14.2.0

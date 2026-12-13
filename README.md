@@ -1,6 +1,67 @@
 # Mockingbird
 
-Mockingbird is a **minimum viable bird-call imitation app** with separate Streamlit entrypoints for prediction, admin, and public contribution:
+You heard a bird but could not record it. Can you say “di-ga, gu, qi-qi”, hum or whistle what you remember and find the bird? **The goal is worldwide identification from human imitations, including species with no human training examples.** Mockingbird learns how timing, pitch movement and sound quality relate across human and bird sounds. New species can join the search through field recordings alone.
+
+The current research library has **197 species and 3,083 overlapping windows from 763 audio files**. The new China selection includes 63 species. Species search is experimental. Human species evaluation covers one performer and ten species. There is no human accuracy estimate for the newly added Chinese birds.
+
+[字音、哼唱和滑窗测试](resources/SLIDING_SEARCH.md) · [Earlier worldwide search and China results](resources/GLOBAL_SEARCH.md) · [Original benchmarks](resources/RESULTS.md) · [Public data audit](resources/PUBLIC_AUDIO.md)
+
+## Use the fitted local app
+
+From the project folder with the research environment and data installed, run
+
+```bash
+.venv/bin/streamlit run streamlit_app.py --server.address 127.0.0.1
+```
+
+**Try 白头鹎 first.** Choose **Practice · 听声模仿**, play a Light-vented Bulbul recording, then imitate one phrase. The first recording lasts 29.6 seconds. Select **跳到参考片段** to jump to the phrase around 19.2 seconds. The practice sound and search references come from different observers for that species. Switch between ten common birds, the 63-species China selection and the full library. The target affects the feedback after the search. It is never a model input.
+
+- **Species** searches the selected library. Chinese and English names are searchable for the new species. Enter a shortlist to restrict the candidates.
+- **Practice · 听声模仿** offers 93 full field recordings for 白头鹎、珠颈斑鸠、喜鹊、灰喜鹊、八哥、画眉、鹊鸲、树麻雀、乌鸫、大山雀.
+- **Sound type** ranks 11 categories such as hoots, coos and caws.
+- **Song examples** aligns relative pitch and loudness with the ten-species BirdVox collection.
+
+**No whistle needed.** Choose **字音 / 哼唱** for ordinary syllables or humming and **只比节奏** for noisy beats. You can change modes on the same input. Species and practice accept up to two minutes. The matcher advances through overlapping windows, keeping their order. The players show the approximate reference interval and let you listen beyond it. The 520 MultimodalBirds files contain just three seconds each.
+
+To try the benchmark recordings without a microphone, select **Species → All species → Try a public imitation**. Clear any recording or upload to see this menu. The public sound-type demonstration uses a separate ten-label fit. The search excludes each BirdVox stimulus when playing its human imitation.
+
+Listen to the candidates before drawing conclusions. The app will rank an audible sound even if its source is missing from the library. It does not estimate the probability that a bird has been identified.
+
+The new path accepts a recording or upload for the current search only. It never saves that query as training data. No Xeno-canto key, contribution account or self-recorded dataset is needed. Use the sidebar for the original model. A fresh checkout defaults to the original app until the research files have been built.
+
+## Reproduce the public-data experiment
+
+Use Python 3.11 and curl. These commands fetch the public audio selections, verify them and fit the models locally.
+
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements-retrieval.txt
+python scripts/00_setup/prepare_birdvox.py
+python scripts/00_setup/fetch_imitation_audio.py vis fg sk dev eval
+python scripts/00_setup/fetch_gallery.py
+python scripts/02_retrieval/experiment.py
+python scripts/03_global_search/collect.py
+python scripts/03_global_search/prepare.py
+python scripts/03_global_search/train.py
+python scripts/03_global_search/check_transfer.py
+python scripts/04_sliding_search/build.py
+python scripts/04_sliding_search/train_voice.py
+python scripts/04_sliding_search/calibrate.py
+python scripts/04_sliding_search/evaluate.py
+python scripts/04_sliding_search/check_prompts.py
+python -m pytest -q tests scripts/07_tests
+```
+
+The third stage restores 493 pinned iNaturalist recordings, screens them and builds the global matcher under `data/03_global_search/china_v1/model/`. See `transfer.npz` for the index, `metrics.json` for results, `china_gallery.csv` for references, and `held_out_birds.csv` for excluded practice and test birds. The earlier 134-species index remains in its original directory.
+
+The fourth stage creates `data/04_sliding_search/v1/`. Run the first three stage-four scripts in order to build the full recordings and window index, fit the timing models and calibrate the reference scores. The app checks that the fitted files belong together. The last two scripts report per-query species ranks and a separate five-way recording test. The [evaluation report](resources/SLIDING_SEARCH.md) separates human examples, synthetic stress tests and original field recordings. The 63 regional species were excluded from the timing fit.
+
+The ZIP downloader reads selected members using HTTP byte ranges and checks their CRCs. Rerunning skips verified audio. Data stay under `data/00_setup/`. In `data/02_retrieval/v1/`, see `metrics.json` for benchmark scores, `queries.csv` for matching and exclusion of text-only prompts from pair training, `references.csv` for provenance and `gallery.csv` for the searchable species. The local models are `sound_model.npz` and `reference_index.npz`. The separate evaluation weights and example paths are in `public_examples.npz`. The original checkpoint stays in `artifacts/`. Raw recordings and research artifacts are excluded from Git. Review source terms before sharing or hosting this research build.
+
+## Original ten-species workflow
+
+The original Streamlit entry points remain available for prediction, admin and public contribution.
 
 - a public prediction app for end users
 - a private collection/training app for admins
@@ -19,7 +80,7 @@ This first version is intentionally narrow:
 
 This is a vibe-coding project currently under development.
 
-## Included species
+## Original species
 
 - American Robin
 - Northern Cardinal
@@ -44,7 +105,7 @@ This is a vibe-coding project currently under development.
 - `artifacts/`: trained PyTorch checkpoint + metrics
 - `supabase/mimic_submissions.sql`: one-time schema setup for the public contribution app
 
-## Quickstart
+## Original model setup
 
 Create a virtual environment and install the package:
 
@@ -227,9 +288,6 @@ This makes the headline metrics much closer to the real product question: can a 
 - Pitch tracking on noisy or very breathy recordings can still be unstable
 - Some file formats may depend on host audio codecs; WAV works best for the MVP
 
-## Next steps
+## Next validation step
 
-- collect a paired human imitation dataset
-- add top matched reference clips and attribution links in the UI
-- move to an embedding-retrieval model for better mimic handling
-- expose a small API if the app outgrows Streamlit-only hosting
+Seek access to additional BirdVox performers and evaluate new speakers and new source recordings together. Keep the public-data benchmarks separate from any opt-in contribution workflow.

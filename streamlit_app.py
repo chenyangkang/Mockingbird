@@ -6,6 +6,7 @@ import streamlit as st
 from mockingbird.audio import build_spectrogram_figure, build_waveform_figure, load_audio
 from mockingbird.config import MODEL_PATH, SAMPLE_RATE
 from mockingbird.inference import load_artifact, predict_from_source
+from mockingbird import match_ui
 from mockingbird.settings import get_contribution_app_url
 
 
@@ -101,6 +102,9 @@ def render_cross_links() -> None:
 
 def main() -> None:
     inject_styles()
+    if match_ui.ready() and not st.sidebar.checkbox("Use the original ten-species model"):
+        match_ui.render_matcher()
+        return
     st.markdown(
         """
         <div class="hero">

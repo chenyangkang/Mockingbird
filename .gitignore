@@ -16,3 +16,10 @@ data/human_mimics/*
 !data/human_mimics/.gitkeep
 !data/human_mimics/README.md
 artifacts/mockingbird_baseline.joblib
+
+# Public-data experiments (local audio and fitted models)
+data/00_setup/
+data/02_retrieval/
+
+data/03_global_search/
+data/04_sliding_search/
