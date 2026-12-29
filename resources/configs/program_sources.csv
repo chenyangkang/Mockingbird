@@ -1,0 +1,764 @@
+audio,label,zh,group,corpus,source,author,license,control
+data/00_setup/multi/multimodalbirds/data/amecro/sounds/XC569624_00002.wav,American Crow,,569624,multi,https://xeno-canto.org/569624,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/amecro/sounds/XC460872_00001.wav,American Crow,,460872,multi,https://xeno-canto.org/460872,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/amecro/sounds/XC568327_00023.wav,American Crow,,568327,multi,https://xeno-canto.org/568327,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/amecro/sounds/XC322267_00009.wav,American Crow,,322267,multi,https://xeno-canto.org/322267,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/amegfi/sounds/XC582147_00004.wav,American Goldfinch,,582147,multi,https://xeno-canto.org/582147,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/amegfi/sounds/XC552887_00021.wav,American Goldfinch,,552887,multi,https://xeno-canto.org/552887,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/amegfi/sounds/XC580587_00010.wav,American Goldfinch,,580587,multi,https://xeno-canto.org/580587,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/amegfi/sounds/XC549768_00008.wav,American Goldfinch,,549768,multi,https://xeno-canto.org/549768,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/amerob/sounds/XC282247_00013.wav,American Robin,,282247,multi,https://xeno-canto.org/282247,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/amerob/sounds/XC574482_00058.wav,American Robin,,574482,multi,https://xeno-canto.org/574482,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/amerob/sounds/XC293029_00314.wav,American Robin,,293029,multi,https://xeno-canto.org/293029,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/amerob/sounds/XC267722_00260.wav,American Robin,,267722,multi,https://xeno-canto.org/267722,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/amewoo/sounds/XC544586_00016.wav,American Woodcock,,544586,multi,https://xeno-canto.org/544586,MultimodalBirds,https://zenodo.org/records/17633387,1
+data/00_setup/multi/multimodalbirds/data/amewoo/sounds/XC539023_00015.wav,American Woodcock,,539023,multi,https://xeno-canto.org/539023,MultimodalBirds,https://zenodo.org/records/17633387,1
+data/00_setup/multi/multimodalbirds/data/amewoo/sounds/XC516112_00023.wav,American Woodcock,,516112,multi,https://xeno-canto.org/516112,MultimodalBirds,https://zenodo.org/records/17633387,1
+data/00_setup/multi/multimodalbirds/data/amewoo/sounds/XC538039_00029.wav,American Woodcock,,538039,multi,https://xeno-canto.org/538039,MultimodalBirds,https://zenodo.org/records/17633387,1
+data/00_setup/multi/multimodalbirds/data/astfly/sounds/XC574241_00039.wav,Ash-throated Flycatcher,,574241,multi,https://xeno-canto.org/574241,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/astfly/sounds/XC583834_00105.wav,Ash-throated Flycatcher,,583834,multi,https://xeno-canto.org/583834,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/astfly/sounds/XC583832_00182.wav,Ash-throated Flycatcher,,583832,multi,https://xeno-canto.org/583832,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/astfly/sounds/XC551592_00008.wav,Ash-throated Flycatcher,,551592,multi,https://xeno-canto.org/551592,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/banswa/sounds/XC571378_00001.wav,Sand Martin,,571378,multi,https://xeno-canto.org/571378,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/banswa/sounds/XC575760_00023.wav,Sand Martin,,575760,multi,https://xeno-canto.org/575760,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/banswa/sounds/XC580561_00017.wav,Sand Martin,,580561,multi,https://xeno-canto.org/580561,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/banswa/sounds/XC580563_00029.wav,Sand Martin,,580563,multi,https://xeno-canto.org/580563,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/barswa/sounds/XC361215_00003.wav,Barn Swallow,,361215,multi,https://xeno-canto.org/361215,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/barswa/sounds/XC361213_00008.wav,Barn Swallow,,361213,multi,https://xeno-canto.org/361213,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/barswa/sounds/XC361216_00002.wav,Barn Swallow,,361216,multi,https://xeno-canto.org/361216,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/barswa/sounds/XC492100_00043.wav,Barn Swallow,,492100,multi,https://xeno-canto.org/492100,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/bewwre/sounds/XC309472_00001.wav,Bewick's Wren,,309472,multi,https://xeno-canto.org/309472,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/bewwre/sounds/XC580357_00011.wav,Bewick's Wren,,580357,multi,https://xeno-canto.org/580357,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/bewwre/sounds/XC351082_00010.wav,Bewick's Wren,,351082,multi,https://xeno-canto.org/351082,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/bewwre/sounds/XC570250_00004.wav,Bewick's Wren,,570250,multi,https://xeno-canto.org/570250,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/bkcchi/sounds/XC554222_00032.wav,Black-capped Chickadee,,554222,multi,https://xeno-canto.org/554222,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/bkcchi/sounds/XC511283_00042.wav,Black-capped Chickadee,,511283,multi,https://xeno-canto.org/511283,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/bkcchi/sounds/XC521283_00031.wav,Black-capped Chickadee,,521283,multi,https://xeno-canto.org/521283,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/bkcchi/sounds/XC531549_00000.wav,Black-capped Chickadee,,531549,multi,https://xeno-canto.org/531549,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/bkhgro/sounds/XC572850_00012.wav,Black-headed Grosbeak,,572850,multi,https://xeno-canto.org/572850,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/bkhgro/sounds/XC553385_00037.wav,Black-headed Grosbeak,,553385,multi,https://xeno-canto.org/553385,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/bkhgro/sounds/XC555124_00024.wav,Black-headed Grosbeak,,555124,multi,https://xeno-canto.org/555124,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/bkhgro/sounds/XC544394_00019.wav,Black-headed Grosbeak,,544394,multi,https://xeno-canto.org/544394,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/blkpho/sounds/XC559241_00026.wav,Black Phoebe,,559241,multi,https://xeno-canto.org/559241,MultimodalBirds,https://zenodo.org/records/17633387,1
+data/00_setup/multi/multimodalbirds/data/blkpho/sounds/XC545462_00011.wav,Black Phoebe,,545462,multi,https://xeno-canto.org/545462,MultimodalBirds,https://zenodo.org/records/17633387,1
+data/00_setup/multi/multimodalbirds/data/blkpho/sounds/XC513916_00047.wav,Black Phoebe,,513916,multi,https://xeno-canto.org/513916,MultimodalBirds,https://zenodo.org/records/17633387,1
+data/00_setup/multi/multimodalbirds/data/blkpho/sounds/XC513914_00013.wav,Black Phoebe,,513914,multi,https://xeno-canto.org/513914,MultimodalBirds,https://zenodo.org/records/17633387,1
+data/00_setup/multi/multimodalbirds/data/blugrb1/sounds/XC578118_00023.wav,Blue Grosbeak,,578118,multi,https://xeno-canto.org/578118,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/blugrb1/sounds/XC549201_00048.wav,Blue Grosbeak,,549201,multi,https://xeno-canto.org/549201,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/blugrb1/sounds/XC554790_00059.wav,Blue Grosbeak,,554790,multi,https://xeno-canto.org/554790,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/blugrb1/sounds/XC575688_00069.wav,Blue Grosbeak,,575688,multi,https://xeno-canto.org/575688,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/blujay/sounds/XC453939_00009.wav,Blue Jay,,453939,multi,https://xeno-canto.org/453939,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/blujay/sounds/XC164548_00003.wav,Blue Jay,,164548,multi,https://xeno-canto.org/164548,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/blujay/sounds/XC37650_00008.wav,Blue Jay,,37650,multi,https://xeno-canto.org/37650,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/blujay/sounds/XC140831_00002.wav,Blue Jay,,140831,multi,https://xeno-canto.org/140831,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/boboli/sounds/XC545905_00075.wav,Bobolink,,545905,multi,https://xeno-canto.org/545905,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/boboli/sounds/XC543031_00010.wav,Bobolink,,543031,multi,https://xeno-canto.org/543031,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/boboli/sounds/XC543032_00028.wav,Bobolink,,543032,multi,https://xeno-canto.org/543032,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/boboli/sounds/XC550363_00061.wav,Bobolink,,550363,multi,https://xeno-canto.org/550363,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/brdowl/sounds/XC580532_00002.wav,Barred Owl,,580532,multi,https://xeno-canto.org/580532,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/brdowl/sounds/XC500514_00018.wav,Barred Owl,,500514,multi,https://xeno-canto.org/500514,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/brdowl/sounds/XC511585_00041.wav,Barred Owl,,511585,multi,https://xeno-canto.org/511585,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/brdowl/sounds/XC550538_00000.wav,Barred Owl,,550538,multi,https://xeno-canto.org/550538,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/brnthr/sounds/XC570946_00006.wav,Brown Thrasher,,570946,multi,https://xeno-canto.org/570946,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/brnthr/sounds/XC540589_00161.wav,Brown Thrasher,,540589,multi,https://xeno-canto.org/540589,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/brnthr/sounds/XC568717_00058.wav,Brown Thrasher,,568717,multi,https://xeno-canto.org/568717,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/brnthr/sounds/XC580989_00059.wav,Brown Thrasher,,580989,multi,https://xeno-canto.org/580989,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/btywar/sounds/XC575935_00157.wav,Black-throated Grey Warbler,,575935,multi,https://xeno-canto.org/575935,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/btywar/sounds/XC417738_00066.wav,Black-throated Grey Warbler,,417738,multi,https://xeno-canto.org/417738,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/btywar/sounds/XC567442_00108.wav,Black-throated Grey Warbler,,567442,multi,https://xeno-canto.org/567442,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/btywar/sounds/XC555143_00010.wav,Black-throated Grey Warbler,,555143,multi,https://xeno-canto.org/555143,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/buggna/sounds/XC475328_00003.wav,Blue-grey Gnatcatcher,,475328,multi,https://xeno-canto.org/475328,MultimodalBirds,https://zenodo.org/records/17633387,1
+data/00_setup/multi/multimodalbirds/data/buggna/sounds/XC578094_00041.wav,Blue-grey Gnatcatcher,,578094,multi,https://xeno-canto.org/578094,MultimodalBirds,https://zenodo.org/records/17633387,1
+data/00_setup/multi/multimodalbirds/data/buggna/sounds/XC571040_00062.wav,Blue-grey Gnatcatcher,,571040,multi,https://xeno-canto.org/571040,MultimodalBirds,https://zenodo.org/records/17633387,1
+data/00_setup/multi/multimodalbirds/data/buggna/sounds/XC586455_00002.wav,Blue-grey Gnatcatcher,,586455,multi,https://xeno-canto.org/586455,MultimodalBirds,https://zenodo.org/records/17633387,1
+data/00_setup/multi/multimodalbirds/data/buhvir/sounds/XC543250_00050.wav,Blue-headed Vireo,,543250,multi,https://xeno-canto.org/543250,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/buhvir/sounds/XC557529_00068.wav,Blue-headed Vireo,,557529,multi,https://xeno-canto.org/557529,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/buhvir/sounds/XC556670_00007.wav,Blue-headed Vireo,,556670,multi,https://xeno-canto.org/556670,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/buhvir/sounds/XC575140_00035.wav,Blue-headed Vireo,,575140,multi,https://xeno-canto.org/575140,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/bulori/sounds/XC551968_00010.wav,Bullock's Oriole,,551968,multi,https://xeno-canto.org/551968,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/bulori/sounds/XC546787_00003.wav,Bullock's Oriole,,546787,multi,https://xeno-canto.org/546787,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/bulori/sounds/XC539959_00060.wav,Bullock's Oriole,,539959,multi,https://xeno-canto.org/539959,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/bulori/sounds/XC540871_00080.wav,Bullock's Oriole,,540871,multi,https://xeno-canto.org/540871,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/bushti/sounds/XC582653_00018.wav,American Bushtit,,582653,multi,https://xeno-canto.org/582653,MultimodalBirds,https://zenodo.org/records/17633387,1
+data/00_setup/multi/multimodalbirds/data/bushti/sounds/XC584559_00001.wav,American Bushtit,,584559,multi,https://xeno-canto.org/584559,MultimodalBirds,https://zenodo.org/records/17633387,1
+data/00_setup/multi/multimodalbirds/data/bushti/sounds/XC537968_00022.wav,American Bushtit,,537968,multi,https://xeno-canto.org/537968,MultimodalBirds,https://zenodo.org/records/17633387,1
+data/00_setup/multi/multimodalbirds/data/bushti/sounds/XC563937_00000.wav,American Bushtit,,563937,multi,https://xeno-canto.org/563937,MultimodalBirds,https://zenodo.org/records/17633387,1
+data/00_setup/multi/multimodalbirds/data/calgul/sounds/XC571011_00144.wav,California Gull,,571011,multi,https://xeno-canto.org/571011,MultimodalBirds,https://zenodo.org/records/17633387,1
+data/00_setup/multi/multimodalbirds/data/calgul/sounds/XC571011_00076.wav,California Gull,,571011,multi,https://xeno-canto.org/571011,MultimodalBirds,https://zenodo.org/records/17633387,1
+data/00_setup/multi/multimodalbirds/data/calgul/sounds/XC571011_00093.wav,California Gull,,571011,multi,https://xeno-canto.org/571011,MultimodalBirds,https://zenodo.org/records/17633387,1
+data/00_setup/multi/multimodalbirds/data/calgul/sounds/XC571011_00143.wav,California Gull,,571011,multi,https://xeno-canto.org/571011,MultimodalBirds,https://zenodo.org/records/17633387,1
+data/00_setup/multi/multimodalbirds/data/calqua/sounds/XC584999_00018.wav,California Quail,,584999,multi,https://xeno-canto.org/584999,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/calqua/sounds/XC528036_00004.wav,California Quail,,528036,multi,https://xeno-canto.org/528036,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/calqua/sounds/XC578136_00041.wav,California Quail,,578136,multi,https://xeno-canto.org/578136,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/calqua/sounds/XC534189_00013.wav,California Quail,,534189,multi,https://xeno-canto.org/534189,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/cangoo/sounds/XC472450_00008.wav,Canada Goose,,472450,multi,https://xeno-canto.org/472450,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/cangoo/sounds/XC531515_00012.wav,Canada Goose,,531515,multi,https://xeno-canto.org/531515,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/cangoo/sounds/XC533589_00017.wav,Canada Goose,,533589,multi,https://xeno-canto.org/533589,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/cangoo/sounds/XC534723_00005.wav,Canada Goose,,534723,multi,https://xeno-canto.org/534723,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/canwre/sounds/XC511354_00031.wav,Canyon Wren,,511354,multi,https://xeno-canto.org/511354,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/canwre/sounds/XC511294_00028.wav,Canyon Wren,,511294,multi,https://xeno-canto.org/511294,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/canwre/sounds/XC578552_00022.wav,Canyon Wren,,578552,multi,https://xeno-canto.org/578552,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/canwre/sounds/XC562204_00025.wav,Canyon Wren,,562204,multi,https://xeno-canto.org/562204,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/carwre/sounds/XC382238_00009.wav,Carolina Wren,,382238,multi,https://xeno-canto.org/382238,MultimodalBirds,https://zenodo.org/records/17633387,1
+data/00_setup/multi/multimodalbirds/data/carwre/sounds/XC358187_00023.wav,Carolina Wren,,358187,multi,https://xeno-canto.org/358187,MultimodalBirds,https://zenodo.org/records/17633387,1
+data/00_setup/multi/multimodalbirds/data/carwre/sounds/XC212257_00000.wav,Carolina Wren,,212257,multi,https://xeno-canto.org/212257,MultimodalBirds,https://zenodo.org/records/17633387,1
+data/00_setup/multi/multimodalbirds/data/carwre/sounds/XC286404_00000.wav,Carolina Wren,,286404,multi,https://xeno-canto.org/286404,MultimodalBirds,https://zenodo.org/records/17633387,1
+data/00_setup/multi/multimodalbirds/data/casfin/sounds/XC551002_00028.wav,Cassin's Finch,,551002,multi,https://xeno-canto.org/551002,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/casfin/sounds/XC551543_00025.wav,Cassin's Finch,,551543,multi,https://xeno-canto.org/551543,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/casfin/sounds/XC563639_00000.wav,Cassin's Finch,,563639,multi,https://xeno-canto.org/563639,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/casfin/sounds/XC551505_00047.wav,Cassin's Finch,,551505,multi,https://xeno-canto.org/551505,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/caster1/sounds/XC505894_00029.wav,Caspian Tern,,505894,multi,https://xeno-canto.org/505894,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/caster1/sounds/XC558043_00014.wav,Caspian Tern,,558043,multi,https://xeno-canto.org/558043,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/caster1/sounds/XC556708_00035.wav,Caspian Tern,,556708,multi,https://xeno-canto.org/556708,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/caster1/sounds/XC578610_00027.wav,Caspian Tern,,578610,multi,https://xeno-canto.org/578610,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/casvir/sounds/XC509629_00001.wav,Cassin's Vireo,,509629,multi,https://xeno-canto.org/509629,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/casvir/sounds/XC571064_00025.wav,Cassin's Vireo,,571064,multi,https://xeno-canto.org/571064,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/casvir/sounds/XC573278_00033.wav,Cassin's Vireo,,573278,multi,https://xeno-canto.org/573278,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/casvir/sounds/XC570379_00044.wav,Cassin's Vireo,,570379,multi,https://xeno-canto.org/570379,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/chispa/sounds/XC565517_00012.wav,Chipping Sparrow,,565517,multi,https://xeno-canto.org/565517,MultimodalBirds,https://zenodo.org/records/17633387,1
+data/00_setup/multi/multimodalbirds/data/chispa/sounds/XC580144_00001.wav,Chipping Sparrow,,580144,multi,https://xeno-canto.org/580144,MultimodalBirds,https://zenodo.org/records/17633387,1
+data/00_setup/multi/multimodalbirds/data/chispa/sounds/XC558654_00000.wav,Chipping Sparrow,,558654,multi,https://xeno-canto.org/558654,MultimodalBirds,https://zenodo.org/records/17633387,1
+data/00_setup/multi/multimodalbirds/data/chispa/sounds/XC565114_00016.wav,Chipping Sparrow,,565114,multi,https://xeno-canto.org/565114,MultimodalBirds,https://zenodo.org/records/17633387,1
+data/00_setup/multi/multimodalbirds/data/chswar/sounds/XC566151_00034.wav,Chestnut-sided Warbler,,566151,multi,https://xeno-canto.org/566151,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/chswar/sounds/XC568406_00000.wav,Chestnut-sided Warbler,,568406,multi,https://xeno-canto.org/568406,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/chswar/sounds/XC574076_00002.wav,Chestnut-sided Warbler,,574076,multi,https://xeno-canto.org/574076,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/chswar/sounds/XC567897_00000.wav,Chestnut-sided Warbler,,567897,multi,https://xeno-canto.org/567897,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/clanut/sounds/XC570306_00014.wav,Clark's Nutcracker,,570306,multi,https://xeno-canto.org/570306,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/clanut/sounds/XC570262_00022.wav,Clark's Nutcracker,,570262,multi,https://xeno-canto.org/570262,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/clanut/sounds/XC574407_00045.wav,Clark's Nutcracker,,574407,multi,https://xeno-canto.org/574407,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/clanut/sounds/XC578100_00056.wav,Clark's Nutcracker,,578100,multi,https://xeno-canto.org/578100,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/cliswa/sounds/XC549243_00031.wav,American Cliff Swallow,,549243,multi,https://xeno-canto.org/549243,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/cliswa/sounds/XC511278_00009.wav,American Cliff Swallow,,511278,multi,https://xeno-canto.org/511278,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/cliswa/sounds/XC584842_00057.wav,American Cliff Swallow,,584842,multi,https://xeno-canto.org/584842,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/cliswa/sounds/XC580698_00006.wav,American Cliff Swallow,,580698,multi,https://xeno-canto.org/580698,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/comnig/sounds/XC582239_00001.wav,Common Nighthawk,,582239,multi,https://xeno-canto.org/582239,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/comnig/sounds/XC582238_00001.wav,Common Nighthawk,,582238,multi,https://xeno-canto.org/582238,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/comnig/sounds/XC581003_00061.wav,Common Nighthawk,,581003,multi,https://xeno-canto.org/581003,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/comnig/sounds/XC566622_00012.wav,Common Nighthawk,,566622,multi,https://xeno-canto.org/566622,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/comrav/sounds/XC328160_00000.wav,Northern Raven,,328160,multi,https://xeno-canto.org/328160,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/comrav/sounds/XC443266_00000.wav,Northern Raven,,443266,multi,https://xeno-canto.org/443266,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/comrav/sounds/XC462729_00008.wav,Northern Raven,,462729,multi,https://xeno-canto.org/462729,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/comrav/sounds/XC462725_00000.wav,Northern Raven,,462725,multi,https://xeno-canto.org/462725,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/comred/sounds/XC441264_00025.wav,Common Redpoll,,441264,multi,https://xeno-canto.org/441264,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/comred/sounds/XC437864_00032.wav,Common Redpoll,,437864,multi,https://xeno-canto.org/437864,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/comred/sounds/XC505076_00004.wav,Common Redpoll,,505076,multi,https://xeno-canto.org/505076,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/comred/sounds/XC218778_00098.wav,Common Redpoll,,218778,multi,https://xeno-canto.org/218778,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/comter/sounds/XC580774_00010.wav,Common Tern,,580774,multi,https://xeno-canto.org/580774,MultimodalBirds,https://zenodo.org/records/17633387,1
+data/00_setup/multi/multimodalbirds/data/comter/sounds/XC182897_00002.wav,Common Tern,,182897,multi,https://xeno-canto.org/182897,MultimodalBirds,https://zenodo.org/records/17633387,1
+data/00_setup/multi/multimodalbirds/data/comter/sounds/XC190510_00018.wav,Common Tern,,190510,multi,https://xeno-canto.org/190510,MultimodalBirds,https://zenodo.org/records/17633387,1
+data/00_setup/multi/multimodalbirds/data/comter/sounds/XC326095_00014.wav,Common Tern,,326095,multi,https://xeno-canto.org/326095,MultimodalBirds,https://zenodo.org/records/17633387,1
+data/00_setup/multi/multimodalbirds/data/comyel/sounds/XC335700_00000.wav,Common Yellowthroat,,335700,multi,https://xeno-canto.org/335700,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/comyel/sounds/XC278352_00017.wav,Common Yellowthroat,,278352,multi,https://xeno-canto.org/278352,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/comyel/sounds/XC576233_00022.wav,Common Yellowthroat,,576233,multi,https://xeno-canto.org/576233,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/comyel/sounds/XC130549_00006.wav,Common Yellowthroat,,130549,multi,https://xeno-canto.org/130549,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/coohaw/sounds/XC563026_00035.wav,Cooper's Hawk,,563026,multi,https://xeno-canto.org/563026,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/coohaw/sounds/XC548235_00009.wav,Cooper's Hawk,,548235,multi,https://xeno-canto.org/548235,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/coohaw/sounds/XC553396_00003.wav,Cooper's Hawk,,553396,multi,https://xeno-canto.org/553396,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/coohaw/sounds/XC580820_00002.wav,Cooper's Hawk,,580820,multi,https://xeno-canto.org/580820,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/cowscj1/sounds/XC580707_00021.wav,California Scrub Jay,,580707,multi,https://xeno-canto.org/580707,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/cowscj1/sounds/XC566762_00025.wav,California Scrub Jay,,566762,multi,https://xeno-canto.org/566762,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/cowscj1/sounds/XC578097_00022.wav,California Scrub Jay,,578097,multi,https://xeno-canto.org/578097,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/cowscj1/sounds/XC561469_00029.wav,California Scrub Jay,,561469,multi,https://xeno-canto.org/561469,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/daejun/sounds/XC188356_00000.wav,Dark-eyed Junco,,188356,multi,https://xeno-canto.org/188356,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/daejun/sounds/XC571056_00012.wav,Dark-eyed Junco,,571056,multi,https://xeno-canto.org/571056,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/daejun/sounds/XC363228_00052.wav,Dark-eyed Junco,,363228,multi,https://xeno-canto.org/363228,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/daejun/sounds/XC571074_00006.wav,Dark-eyed Junco,,571074,multi,https://xeno-canto.org/571074,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/easkin/sounds/XC574725_00018.wav,Eastern Kingbird,,574725,multi,https://xeno-canto.org/574725,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/easkin/sounds/XC574724_00019.wav,Eastern Kingbird,,574724,multi,https://xeno-canto.org/574724,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/easkin/sounds/XC581342_00006.wav,Eastern Kingbird,,581342,multi,https://xeno-canto.org/581342,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/easkin/sounds/XC509628_00004.wav,Eastern Kingbird,,509628,multi,https://xeno-canto.org/509628,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/easmea/sounds/XC377106_00058.wav,Eastern Meadowlark,,377106,multi,https://xeno-canto.org/377106,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/easmea/sounds/XC415789_00001.wav,Eastern Meadowlark,,415789,multi,https://xeno-canto.org/415789,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/easmea/sounds/XC563013_00095.wav,Eastern Meadowlark,,563013,multi,https://xeno-canto.org/563013,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/easmea/sounds/XC420917_00017.wav,Eastern Meadowlark,,420917,multi,https://xeno-canto.org/420917,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/easpho/sounds/XC570858_00016.wav,Eastern Phoebe,,570858,multi,https://xeno-canto.org/570858,MultimodalBirds,https://zenodo.org/records/17633387,1
+data/00_setup/multi/multimodalbirds/data/easpho/sounds/XC564546_00016.wav,Eastern Phoebe,,564546,multi,https://xeno-canto.org/564546,MultimodalBirds,https://zenodo.org/records/17633387,1
+data/00_setup/multi/multimodalbirds/data/easpho/sounds/XC562622_00030.wav,Eastern Phoebe,,562622,multi,https://xeno-canto.org/562622,MultimodalBirds,https://zenodo.org/records/17633387,1
+data/00_setup/multi/multimodalbirds/data/easpho/sounds/XC562854_00007.wav,Eastern Phoebe,,562854,multi,https://xeno-canto.org/562854,MultimodalBirds,https://zenodo.org/records/17633387,1
+data/00_setup/multi/multimodalbirds/data/eastow/sounds/XC580960_00231.wav,Eastern Towhee,,580960,multi,https://xeno-canto.org/580960,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/eastow/sounds/XC556509_00018.wav,Eastern Towhee,,556509,multi,https://xeno-canto.org/556509,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/eastow/sounds/XC556508_00009.wav,Eastern Towhee,,556508,multi,https://xeno-canto.org/556508,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/eastow/sounds/XC583502_00051.wav,Eastern Towhee,,583502,multi,https://xeno-canto.org/583502,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/eucdov/sounds/XC553569_00009.wav,Eurasian Collared Dove,,553569,multi,https://xeno-canto.org/553569,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/eucdov/sounds/XC58766_00003.wav,Eurasian Collared Dove,,58766,multi,https://xeno-canto.org/58766,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/eucdov/sounds/XC543193_00001.wav,Eurasian Collared Dove,,543193,multi,https://xeno-canto.org/543193,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/eucdov/sounds/XC37443_00008.wav,Eurasian Collared Dove,,37443,multi,https://xeno-canto.org/37443,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/eursta/sounds/XC463131_00042.wav,Common Starling,,463131,multi,https://xeno-canto.org/463131,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/eursta/sounds/XC374194_00002.wav,Common Starling,,374194,multi,https://xeno-canto.org/374194,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/eursta/sounds/XC372455_00041.wav,Common Starling,,372455,multi,https://xeno-canto.org/372455,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/eursta/sounds/XC434201_00044.wav,Common Starling,,434201,multi,https://xeno-canto.org/434201,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/fiespa/sounds/XC554226_00187.wav,Field Sparrow,,554226,multi,https://xeno-canto.org/554226,MultimodalBirds,https://zenodo.org/records/17633387,1
+data/00_setup/multi/multimodalbirds/data/fiespa/sounds/XC563912_00011.wav,Field Sparrow,,563912,multi,https://xeno-canto.org/563912,MultimodalBirds,https://zenodo.org/records/17633387,1
+data/00_setup/multi/multimodalbirds/data/fiespa/sounds/XC559723_00002.wav,Field Sparrow,,559723,multi,https://xeno-canto.org/559723,MultimodalBirds,https://zenodo.org/records/17633387,1
+data/00_setup/multi/multimodalbirds/data/fiespa/sounds/XC559282_00025.wav,Field Sparrow,,559282,multi,https://xeno-canto.org/559282,MultimodalBirds,https://zenodo.org/records/17633387,1
+data/00_setup/multi/multimodalbirds/data/gadwal/sounds/XC554114_00018.wav,Gadwall,,554114,multi,https://xeno-canto.org/554114,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/gadwal/sounds/XC531308_00027.wav,Gadwall,,531308,multi,https://xeno-canto.org/531308,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/gadwal/sounds/XC558320_00016.wav,Gadwall,,558320,multi,https://xeno-canto.org/558320,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/gadwal/sounds/XC550007_00005.wav,Gadwall,,550007,multi,https://xeno-canto.org/550007,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/gnttow/sounds/XC519647_00009.wav,Green-tailed Towhee,,519647,multi,https://xeno-canto.org/519647,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/gnttow/sounds/XC580993_00064.wav,Green-tailed Towhee,,580993,multi,https://xeno-canto.org/580993,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/gnttow/sounds/XC581000_00130.wav,Green-tailed Towhee,,581000,multi,https://xeno-canto.org/581000,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/gnttow/sounds/XC567184_00022.wav,Green-tailed Towhee,,567184,multi,https://xeno-canto.org/567184,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/gnwtea/sounds/XC533241_00016.wav,Eurasian Teal,,533241,multi,https://xeno-canto.org/533241,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/gnwtea/sounds/XC563267_00009.wav,Eurasian Teal,,563267,multi,https://xeno-canto.org/563267,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/gnwtea/sounds/XC461203_00066.wav,Eurasian Teal,,461203,multi,https://xeno-canto.org/461203,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/gnwtea/sounds/XC533239_00018.wav,Eurasian Teal,,533239,multi,https://xeno-canto.org/533239,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/grcfly/sounds/XC564521_00019.wav,Great Crested Flycatcher,,564521,multi,https://xeno-canto.org/564521,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/grcfly/sounds/XC553228_00017.wav,Great Crested Flycatcher,,553228,multi,https://xeno-canto.org/553228,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/grcfly/sounds/XC565139_00036.wav,Great Crested Flycatcher,,565139,multi,https://xeno-canto.org/565139,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/grcfly/sounds/XC564231_00017.wav,Great Crested Flycatcher,,564231,multi,https://xeno-canto.org/564231,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/greegr/sounds/XC454182_00006.wav,Great Egret,,454182,multi,https://xeno-canto.org/454182,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/greegr/sounds/XC512125_00001.wav,Great Egret,,512125,multi,https://xeno-canto.org/512125,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/greegr/sounds/XC558126_00341.wav,Great Egret,,558126,multi,https://xeno-canto.org/558126,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/greegr/sounds/XC497808_00003.wav,Great Egret,,497808,multi,https://xeno-canto.org/497808,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/greyel/sounds/XC533414_00011.wav,Greater Yellowlegs,,533414,multi,https://xeno-canto.org/533414,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/greyel/sounds/XC584815_00002.wav,Greater Yellowlegs,,584815,multi,https://xeno-canto.org/584815,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/greyel/sounds/XC444074_00008.wav,Greater Yellowlegs,,444074,multi,https://xeno-canto.org/444074,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/greyel/sounds/XC549796_00010.wav,Greater Yellowlegs,,549796,multi,https://xeno-canto.org/549796,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/grhowl/sounds/XC569819_00008.wav,Great Horned Owl,,569819,multi,https://xeno-canto.org/569819,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/grhowl/sounds/XC506643_00014.wav,Great Horned Owl,,506643,multi,https://xeno-canto.org/506643,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/grhowl/sounds/XC400685_00021.wav,Great Horned Owl,,400685,multi,https://xeno-canto.org/400685,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/grhowl/sounds/XC334230_00031.wav,Great Horned Owl,,334230,multi,https://xeno-canto.org/334230,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/grtgra/sounds/XC530989_00392.wav,Great-tailed Grackle,,530989,multi,https://xeno-canto.org/530989,MultimodalBirds,https://zenodo.org/records/17633387,1
+data/00_setup/multi/multimodalbirds/data/grtgra/sounds/XC530996_00430.wav,Great-tailed Grackle,,530996,multi,https://xeno-canto.org/530996,MultimodalBirds,https://zenodo.org/records/17633387,1
+data/00_setup/multi/multimodalbirds/data/grtgra/sounds/XC570596_00004.wav,Great-tailed Grackle,,570596,multi,https://xeno-canto.org/570596,MultimodalBirds,https://zenodo.org/records/17633387,1
+data/00_setup/multi/multimodalbirds/data/grtgra/sounds/XC567459_00041.wav,Great-tailed Grackle,,567459,multi,https://xeno-canto.org/567459,MultimodalBirds,https://zenodo.org/records/17633387,1
+data/00_setup/multi/multimodalbirds/data/grycat/sounds/XC579778_00016.wav,Grey Catbird,,579778,multi,https://xeno-canto.org/579778,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/grycat/sounds/XC476572_00013.wav,Grey Catbird,,476572,multi,https://xeno-canto.org/476572,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/grycat/sounds/XC379736_00030.wav,Grey Catbird,,379736,multi,https://xeno-canto.org/379736,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/grycat/sounds/XC415439_00003.wav,Grey Catbird,,415439,multi,https://xeno-canto.org/415439,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/hamfly/sounds/XC565267_00199.wav,Hammond's Flycatcher,,565267,multi,https://xeno-canto.org/565267,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/hamfly/sounds/XC565253_00014.wav,Hammond's Flycatcher,,565253,multi,https://xeno-canto.org/565253,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/hamfly/sounds/XC509621_00018.wav,Hammond's Flycatcher,,509621,multi,https://xeno-canto.org/509621,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/hamfly/sounds/XC565255_00063.wav,Hammond's Flycatcher,,565255,multi,https://xeno-canto.org/565255,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/hergul/sounds/XC584155_00029.wav,European Herring Gull,,584155,multi,https://xeno-canto.org/584155,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/hergul/sounds/XC539131_00008.wav,European Herring Gull,,539131,multi,https://xeno-canto.org/539131,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/hergul/sounds/XC586277_00002.wav,European Herring Gull,,586277,multi,https://xeno-canto.org/586277,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/hergul/sounds/XC511202_00000.wav,European Herring Gull,,511202,multi,https://xeno-canto.org/511202,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/herthr/sounds/XC328619_00014.wav,Hermit Thrush,,328619,multi,https://xeno-canto.org/328619,MultimodalBirds,https://zenodo.org/records/17633387,1
+data/00_setup/multi/multimodalbirds/data/herthr/sounds/XC487056_00000.wav,Hermit Thrush,,487056,multi,https://xeno-canto.org/487056,MultimodalBirds,https://zenodo.org/records/17633387,1
+data/00_setup/multi/multimodalbirds/data/herthr/sounds/XC575485_00075.wav,Hermit Thrush,,575485,multi,https://xeno-canto.org/575485,MultimodalBirds,https://zenodo.org/records/17633387,1
+data/00_setup/multi/multimodalbirds/data/herthr/sounds/XC571860_00018.wav,Hermit Thrush,,571860,multi,https://xeno-canto.org/571860,MultimodalBirds,https://zenodo.org/records/17633387,1
+data/00_setup/multi/multimodalbirds/data/hoowar/sounds/XC564991_00154.wav,Hooded Warbler,,564991,multi,https://xeno-canto.org/564991,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/hoowar/sounds/XC465133_00030.wav,Hooded Warbler,,465133,multi,https://xeno-canto.org/465133,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/hoowar/sounds/XC572699_00082.wav,Hooded Warbler,,572699,multi,https://xeno-canto.org/572699,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/hoowar/sounds/XC565257_00040.wav,Hooded Warbler,,565257,multi,https://xeno-canto.org/565257,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/horlar/sounds/XC485435_00001.wav,Horned Lark,,485435,multi,https://xeno-canto.org/485435,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/horlar/sounds/XC554591_00001.wav,Horned Lark,,554591,multi,https://xeno-canto.org/554591,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/horlar/sounds/XC554589_00004.wav,Horned Lark,,554589,multi,https://xeno-canto.org/554589,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/horlar/sounds/XC535598_00258.wav,Horned Lark,,535598,multi,https://xeno-canto.org/535598,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/houfin/sounds/XC569976_00030.wav,House Finch,,569976,multi,https://xeno-canto.org/569976,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/houfin/sounds/XC544463_00006.wav,House Finch,,544463,multi,https://xeno-canto.org/544463,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/houfin/sounds/XC312959_00000.wav,House Finch,,312959,multi,https://xeno-canto.org/312959,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/houfin/sounds/XC564235_00009.wav,House Finch,,564235,multi,https://xeno-canto.org/564235,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/houspa/sounds/XC534603_00010.wav,House Sparrow,,534603,multi,https://xeno-canto.org/534603,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/houspa/sounds/XC414505_00050.wav,House Sparrow,,414505,multi,https://xeno-canto.org/414505,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/houspa/sounds/XC530808_00000.wav,House Sparrow,,530808,multi,https://xeno-canto.org/530808,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/houspa/sounds/XC576358_00011.wav,House Sparrow,,576358,multi,https://xeno-canto.org/576358,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/houwre/sounds/XC233124_00000.wav,House Wren,,233124,multi,https://xeno-canto.org/233124,MultimodalBirds,https://zenodo.org/records/17633387,1
+data/00_setup/multi/multimodalbirds/data/houwre/sounds/XC490595_00024.wav,House Wren,,490595,multi,https://xeno-canto.org/490595,MultimodalBirds,https://zenodo.org/records/17633387,1
+data/00_setup/multi/multimodalbirds/data/houwre/sounds/XC142580_00000.wav,House Wren,,142580,multi,https://xeno-canto.org/142580,MultimodalBirds,https://zenodo.org/records/17633387,1
+data/00_setup/multi/multimodalbirds/data/houwre/sounds/XC130738_00000.wav,House Wren,,130738,multi,https://xeno-canto.org/130738,MultimodalBirds,https://zenodo.org/records/17633387,1
+data/00_setup/multi/multimodalbirds/data/indbun/sounds/XC562042_00098.wav,Indigo Bunting,,562042,multi,https://xeno-canto.org/562042,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/indbun/sounds/XC570217_00002.wav,Indigo Bunting,,570217,multi,https://xeno-canto.org/570217,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/indbun/sounds/XC570218_00009.wav,Indigo Bunting,,570218,multi,https://xeno-canto.org/570218,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/indbun/sounds/XC580139_00022.wav,Indigo Bunting,,580139,multi,https://xeno-canto.org/580139,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/lazbun/sounds/XC562464_00010.wav,Lazuli Bunting,,562464,multi,https://xeno-canto.org/562464,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/lazbun/sounds/XC548595_00019.wav,Lazuli Bunting,,548595,multi,https://xeno-canto.org/548595,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/lazbun/sounds/XC548105_00016.wav,Lazuli Bunting,,548105,multi,https://xeno-canto.org/548105,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/lazbun/sounds/XC566219_00007.wav,Lazuli Bunting,,566219,multi,https://xeno-canto.org/566219,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/leafly/sounds/XC509615_00033.wav,Least Flycatcher,,509615,multi,https://xeno-canto.org/509615,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/leafly/sounds/XC559976_00070.wav,Least Flycatcher,,559976,multi,https://xeno-canto.org/559976,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/leafly/sounds/XC524546_00000.wav,Least Flycatcher,,524546,multi,https://xeno-canto.org/524546,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/leafly/sounds/XC557627_00006.wav,Least Flycatcher,,557627,multi,https://xeno-canto.org/557627,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/lesgol/sounds/XC549158_00057.wav,Lesser Goldfinch,,549158,multi,https://xeno-canto.org/549158,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/lesgol/sounds/XC581849_00000.wav,Lesser Goldfinch,,581849,multi,https://xeno-canto.org/581849,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/lesgol/sounds/XC560212_00004.wav,Lesser Goldfinch,,560212,multi,https://xeno-canto.org/560212,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/lesgol/sounds/XC575622_00080.wav,Lesser Goldfinch,,575622,multi,https://xeno-canto.org/575622,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/lesnig/sounds/XC554529_00014.wav,Lesser Nighthawk,,554529,multi,https://xeno-canto.org/554529,MultimodalBirds,https://zenodo.org/records/17633387,1
+data/00_setup/multi/multimodalbirds/data/lesnig/sounds/XC551096_00015.wav,Lesser Nighthawk,,551096,multi,https://xeno-canto.org/551096,MultimodalBirds,https://zenodo.org/records/17633387,1
+data/00_setup/multi/multimodalbirds/data/lesnig/sounds/XC567453_00081.wav,Lesser Nighthawk,,567453,multi,https://xeno-canto.org/567453,MultimodalBirds,https://zenodo.org/records/17633387,1
+data/00_setup/multi/multimodalbirds/data/lesnig/sounds/XC572039_00083.wav,Lesser Nighthawk,,572039,multi,https://xeno-canto.org/572039,MultimodalBirds,https://zenodo.org/records/17633387,1
+data/00_setup/multi/multimodalbirds/data/lesyel/sounds/XC566205_00005.wav,Lesser Yellowlegs,,566205,multi,https://xeno-canto.org/566205,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/lesyel/sounds/XC580871_00005.wav,Lesser Yellowlegs,,580871,multi,https://xeno-canto.org/580871,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/lesyel/sounds/XC510859_00013.wav,Lesser Yellowlegs,,510859,multi,https://xeno-canto.org/510859,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/lesyel/sounds/XC520048_00010.wav,Lesser Yellowlegs,,520048,multi,https://xeno-canto.org/520048,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/linspa/sounds/XC574895_00035.wav,Lincoln's Sparrow,,574895,multi,https://xeno-canto.org/574895,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/linspa/sounds/XC559439_00173.wav,Lincoln's Sparrow,,559439,multi,https://xeno-canto.org/559439,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/linspa/sounds/XC574901_00011.wav,Lincoln's Sparrow,,574901,multi,https://xeno-canto.org/574901,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/linspa/sounds/XC512316_00092.wav,Lincoln's Sparrow,,512316,multi,https://xeno-canto.org/512316,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/macwar/sounds/XC512272_00041.wav,MacGillivray's Warbler,,512272,multi,https://xeno-canto.org/512272,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/macwar/sounds/XC576059_00050.wav,MacGillivray's Warbler,,576059,multi,https://xeno-canto.org/576059,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/macwar/sounds/XC576051_00011.wav,MacGillivray's Warbler,,576051,multi,https://xeno-canto.org/576051,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/macwar/sounds/XC576054_00135.wav,MacGillivray's Warbler,,576054,multi,https://xeno-canto.org/576054,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/mallar3/sounds/XC249273_00000.wav,Mallard,,249273,multi,https://xeno-canto.org/249273,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/mallar3/sounds/XC298758_00000.wav,Mallard,,298758,multi,https://xeno-canto.org/298758,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/mallar3/sounds/XC368580_00007.wav,Mallard,,368580,multi,https://xeno-canto.org/368580,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/mallar3/sounds/XC534739_00002.wav,Mallard,,534739,multi,https://xeno-canto.org/534739,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/marwre/sounds/XC578285_00000.wav,Marsh Wren,,578285,multi,https://xeno-canto.org/578285,MultimodalBirds,https://zenodo.org/records/17633387,1
+data/00_setup/multi/multimodalbirds/data/marwre/sounds/XC490352_00053.wav,Marsh Wren,,490352,multi,https://xeno-canto.org/490352,MultimodalBirds,https://zenodo.org/records/17633387,1
+data/00_setup/multi/multimodalbirds/data/marwre/sounds/XC583937_00005.wav,Marsh Wren,,583937,multi,https://xeno-canto.org/583937,MultimodalBirds,https://zenodo.org/records/17633387,1
+data/00_setup/multi/multimodalbirds/data/marwre/sounds/XC550988_00035.wav,Marsh Wren,,550988,multi,https://xeno-canto.org/550988,MultimodalBirds,https://zenodo.org/records/17633387,1
+data/00_setup/multi/multimodalbirds/data/mouchi/sounds/XC545919_00017.wav,Mountain Chickadee,,545919,multi,https://xeno-canto.org/545919,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/mouchi/sounds/XC511284_00007.wav,Mountain Chickadee,,511284,multi,https://xeno-canto.org/511284,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/mouchi/sounds/XC545917_00070.wav,Mountain Chickadee,,545917,multi,https://xeno-canto.org/545917,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/mouchi/sounds/XC580342_00000.wav,Mountain Chickadee,,580342,multi,https://xeno-canto.org/580342,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/moudov/sounds/XC583578_00000.wav,Mourning Dove,,583578,multi,https://xeno-canto.org/583578,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/moudov/sounds/XC572383_00000.wav,Mourning Dove,,572383,multi,https://xeno-canto.org/572383,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/moudov/sounds/XC583580_00378.wav,Mourning Dove,,583580,multi,https://xeno-canto.org/583580,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/moudov/sounds/XC580701_00002.wav,Mourning Dove,,580701,multi,https://xeno-canto.org/580701,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/norcar/sounds/XC464152_00023.wav,Northern Cardinal,,464152,multi,https://xeno-canto.org/464152,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/norcar/sounds/XC505872_00001.wav,Northern Cardinal,,505872,multi,https://xeno-canto.org/505872,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/norcar/sounds/XC559516_00000.wav,Northern Cardinal,,559516,multi,https://xeno-canto.org/559516,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/norcar/sounds/XC54010_00000.wav,Northern Cardinal,,54010,multi,https://xeno-canto.org/54010,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/norfli/sounds/XC493284_00023.wav,Northern Flicker,,493284,multi,https://xeno-canto.org/493284,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/norfli/sounds/XC583821_00071.wav,Northern Flicker,,583821,multi,https://xeno-canto.org/583821,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/norfli/sounds/XC537971_00020.wav,Northern Flicker,,537971,multi,https://xeno-canto.org/537971,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/norfli/sounds/XC542520_00020.wav,Northern Flicker,,542520,multi,https://xeno-canto.org/542520,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/normoc/sounds/XC320715_00061.wav,Northern Mockingbird,,320715,multi,https://xeno-canto.org/320715,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/normoc/sounds/XC320713_00066.wav,Northern Mockingbird,,320713,multi,https://xeno-canto.org/320713,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/normoc/sounds/XC320714_00042.wav,Northern Mockingbird,,320714,multi,https://xeno-canto.org/320714,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/normoc/sounds/XC141037_00019.wav,Northern Mockingbird,,141037,multi,https://xeno-canto.org/141037,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/olsfly/sounds/XC558723_00011.wav,Olive-sided Flycatcher,,558723,multi,https://xeno-canto.org/558723,MultimodalBirds,https://zenodo.org/records/17633387,1
+data/00_setup/multi/multimodalbirds/data/olsfly/sounds/XC552580_00034.wav,Olive-sided Flycatcher,,552580,multi,https://xeno-canto.org/552580,MultimodalBirds,https://zenodo.org/records/17633387,1
+data/00_setup/multi/multimodalbirds/data/olsfly/sounds/XC571071_00008.wav,Olive-sided Flycatcher,,571071,multi,https://xeno-canto.org/571071,MultimodalBirds,https://zenodo.org/records/17633387,1
+data/00_setup/multi/multimodalbirds/data/olsfly/sounds/XC552579_00001.wav,Olive-sided Flycatcher,,552579,multi,https://xeno-canto.org/552579,MultimodalBirds,https://zenodo.org/records/17633387,1
+data/00_setup/multi/multimodalbirds/data/orcwar/sounds/XC541632_00000.wav,Orange-crowned Warbler,,541632,multi,https://xeno-canto.org/541632,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/orcwar/sounds/XC570927_00055.wav,Orange-crowned Warbler,,570927,multi,https://xeno-canto.org/570927,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/orcwar/sounds/XC567100_00017.wav,Orange-crowned Warbler,,567100,multi,https://xeno-canto.org/567100,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/orcwar/sounds/XC577326_00192.wav,Orange-crowned Warbler,,577326,multi,https://xeno-canto.org/577326,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/osprey/sounds/XC534561_00002.wav,Western Osprey,,534561,multi,https://xeno-canto.org/534561,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/osprey/sounds/XC567834_00024.wav,Western Osprey,,567834,multi,https://xeno-canto.org/567834,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/osprey/sounds/XC556470_00008.wav,Western Osprey,,556470,multi,https://xeno-canto.org/556470,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/osprey/sounds/XC543489_00009.wav,Western Osprey,,543489,multi,https://xeno-canto.org/543489,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/ovenbi1/sounds/XC557110_00000.wav,Ovenbird,,557110,multi,https://xeno-canto.org/557110,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/ovenbi1/sounds/XC552553_00016.wav,Ovenbird,,552553,multi,https://xeno-canto.org/552553,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/ovenbi1/sounds/XC512270_00000.wav,Ovenbird,,512270,multi,https://xeno-canto.org/512270,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/ovenbi1/sounds/XC561370_00007.wav,Ovenbird,,561370,multi,https://xeno-canto.org/561370,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/perfal/sounds/XC545881_00007.wav,Peregrine Falcon,,545881,multi,https://xeno-canto.org/545881,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/perfal/sounds/XC572102_00038.wav,Peregrine Falcon,,572102,multi,https://xeno-canto.org/572102,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/perfal/sounds/XC569837_00000.wav,Peregrine Falcon,,569837,multi,https://xeno-canto.org/569837,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/perfal/sounds/XC502886_00000.wav,Peregrine Falcon,,502886,multi,https://xeno-canto.org/502886,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/pingro/sounds/XC581023_00169.wav,Pine Grosbeak,,581023,multi,https://xeno-canto.org/581023,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/pingro/sounds/XC571006_00039.wav,Pine Grosbeak,,571006,multi,https://xeno-canto.org/571006,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/pingro/sounds/XC511830_00003.wav,Pine Grosbeak,,511830,multi,https://xeno-canto.org/511830,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/pingro/sounds/XC522779_00004.wav,Pine Grosbeak,,522779,multi,https://xeno-canto.org/522779,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/pinsis/sounds/XC574663_00034.wav,Pine Siskin,,574663,multi,https://xeno-canto.org/574663,MultimodalBirds,https://zenodo.org/records/17633387,1
+data/00_setup/multi/multimodalbirds/data/pinsis/sounds/XC574657_00000.wav,Pine Siskin,,574657,multi,https://xeno-canto.org/574657,MultimodalBirds,https://zenodo.org/records/17633387,1
+data/00_setup/multi/multimodalbirds/data/pinsis/sounds/XC574661_00083.wav,Pine Siskin,,574661,multi,https://xeno-canto.org/574661,MultimodalBirds,https://zenodo.org/records/17633387,1
+data/00_setup/multi/multimodalbirds/data/pinsis/sounds/XC574658_00026.wav,Pine Siskin,,574658,multi,https://xeno-canto.org/574658,MultimodalBirds,https://zenodo.org/records/17633387,1
+data/00_setup/multi/multimodalbirds/data/plsvir/sounds/XC575604_00108.wav,Plumbeous Vireo,,575604,multi,https://xeno-canto.org/575604,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/plsvir/sounds/XC450895_00012.wav,Plumbeous Vireo,,450895,multi,https://xeno-canto.org/450895,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/plsvir/sounds/XC450890_00017.wav,Plumbeous Vireo,,450890,multi,https://xeno-canto.org/450890,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/plsvir/sounds/XC481057_00049.wav,Plumbeous Vireo,,481057,multi,https://xeno-canto.org/481057,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/pygnut/sounds/XC571070_00020.wav,Pygmy Nuthatch,,571070,multi,https://xeno-canto.org/571070,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/pygnut/sounds/XC564622_00006.wav,Pygmy Nuthatch,,564622,multi,https://xeno-canto.org/564622,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/pygnut/sounds/XC552760_00005.wav,Pygmy Nuthatch,,552760,multi,https://xeno-canto.org/552760,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/pygnut/sounds/XC577297_00024.wav,Pygmy Nuthatch,,577297,multi,https://xeno-canto.org/577297,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/rebnut/sounds/XC511288_00006.wav,Red-breasted Nuthatch,,511288,multi,https://xeno-canto.org/511288,MultimodalBirds,https://zenodo.org/records/17633387,1
+data/00_setup/multi/multimodalbirds/data/rebnut/sounds/XC585526_00014.wav,Red-breasted Nuthatch,,585526,multi,https://xeno-canto.org/585526,MultimodalBirds,https://zenodo.org/records/17633387,1
+data/00_setup/multi/multimodalbirds/data/rebnut/sounds/XC582573_00013.wav,Red-breasted Nuthatch,,582573,multi,https://xeno-canto.org/582573,MultimodalBirds,https://zenodo.org/records/17633387,1
+data/00_setup/multi/multimodalbirds/data/rebnut/sounds/XC566860_00015.wav,Red-breasted Nuthatch,,566860,multi,https://xeno-canto.org/566860,MultimodalBirds,https://zenodo.org/records/17633387,1
+data/00_setup/multi/multimodalbirds/data/rebwoo/sounds/XC523116_00005.wav,Red-bellied Woodpecker,,523116,multi,https://xeno-canto.org/523116,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/rebwoo/sounds/XC578523_00017.wav,Red-bellied Woodpecker,,578523,multi,https://xeno-canto.org/578523,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/rebwoo/sounds/XC531416_00022.wav,Red-bellied Woodpecker,,531416,multi,https://xeno-canto.org/531416,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/rebwoo/sounds/XC578524_00011.wav,Red-bellied Woodpecker,,578524,multi,https://xeno-canto.org/578524,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/redcro/sounds/XC391866_00000.wav,Red Crossbill,,391866,multi,https://xeno-canto.org/391866,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/redcro/sounds/XC110117_00000.wav,Red Crossbill,,110117,multi,https://xeno-canto.org/110117,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/redcro/sounds/XC251985_00000.wav,Red Crossbill,,251985,multi,https://xeno-canto.org/251985,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/redcro/sounds/XC378909_00000.wav,Red Crossbill,,378909,multi,https://xeno-canto.org/378909,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/reevir1/sounds/XC584066_00012.wav,Red-eyed Vireo,,584066,multi,https://xeno-canto.org/584066,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/reevir1/sounds/XC509632_00018.wav,Red-eyed Vireo,,509632,multi,https://xeno-canto.org/509632,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/reevir1/sounds/XC584067_00135.wav,Red-eyed Vireo,,584067,multi,https://xeno-canto.org/584067,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/reevir1/sounds/XC579024_00013.wav,Red-eyed Vireo,,579024,multi,https://xeno-canto.org/579024,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/reshaw/sounds/XC530993_00016.wav,Red-shouldered Hawk,,530993,multi,https://xeno-canto.org/530993,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/reshaw/sounds/XC530992_00073.wav,Red-shouldered Hawk,,530992,multi,https://xeno-canto.org/530992,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/reshaw/sounds/XC564543_00004.wav,Red-shouldered Hawk,,564543,multi,https://xeno-canto.org/564543,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/reshaw/sounds/XC585663_00033.wav,Red-shouldered Hawk,,585663,multi,https://xeno-canto.org/585663,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/rewbla/sounds/XC542232_00025.wav,Red-winged Blackbird,,542232,multi,https://xeno-canto.org/542232,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/rewbla/sounds/XC363449_00008.wav,Red-winged Blackbird,,363449,multi,https://xeno-canto.org/363449,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/rewbla/sounds/XC413283_00002.wav,Red-winged Blackbird,,413283,multi,https://xeno-canto.org/413283,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/rewbla/sounds/XC266301_00000.wav,Red-winged Blackbird,,266301,multi,https://xeno-canto.org/266301,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/robgro/sounds/XC553898_00020.wav,Rose-breasted Grosbeak,,553898,multi,https://xeno-canto.org/553898,MultimodalBirds,https://zenodo.org/records/17633387,1
+data/00_setup/multi/multimodalbirds/data/robgro/sounds/XC560065_00013.wav,Rose-breasted Grosbeak,,560065,multi,https://xeno-canto.org/560065,MultimodalBirds,https://zenodo.org/records/17633387,1
+data/00_setup/multi/multimodalbirds/data/robgro/sounds/XC572067_00008.wav,Rose-breasted Grosbeak,,572067,multi,https://xeno-canto.org/572067,MultimodalBirds,https://zenodo.org/records/17633387,1
+data/00_setup/multi/multimodalbirds/data/robgro/sounds/XC558664_00024.wav,Rose-breasted Grosbeak,,558664,multi,https://xeno-canto.org/558664,MultimodalBirds,https://zenodo.org/records/17633387,1
+data/00_setup/multi/multimodalbirds/data/rocpig/sounds/XC541143_00011.wav,Rock Dove,,541143,multi,https://xeno-canto.org/541143,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/rocpig/sounds/XC572540_00021.wav,Rock Dove,,572540,multi,https://xeno-canto.org/572540,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/rocpig/sounds/XC511878_00001.wav,Rock Dove,,511878,multi,https://xeno-canto.org/511878,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/rocpig/sounds/XC539061_00000.wav,Rock Dove,,539061,multi,https://xeno-canto.org/539061,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/rocwre/sounds/XC509558_00035.wav,Rock Wren,,509558,multi,https://xeno-canto.org/509558,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/rocwre/sounds/XC517454_00008.wav,Rock Wren,,517454,multi,https://xeno-canto.org/517454,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/rocwre/sounds/XC576853_00041.wav,Rock Wren,,576853,multi,https://xeno-canto.org/576853,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/rocwre/sounds/XC554606_00041.wav,Rock Wren,,554606,multi,https://xeno-canto.org/554606,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/rusbla/sounds/XC552108_00061.wav,Rusty Blackbird,,552108,multi,https://xeno-canto.org/552108,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/rusbla/sounds/XC549771_00003.wav,Rusty Blackbird,,549771,multi,https://xeno-canto.org/549771,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/rusbla/sounds/XC548702_00002.wav,Rusty Blackbird,,548702,multi,https://xeno-canto.org/548702,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/rusbla/sounds/XC548711_00015.wav,Rusty Blackbird,,548711,multi,https://xeno-canto.org/548711,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/sagthr/sounds/XC575467_00202.wav,Sage Thrasher,,575467,multi,https://xeno-canto.org/575467,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/sagthr/sounds/XC575470_00449.wav,Sage Thrasher,,575470,multi,https://xeno-canto.org/575470,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/sagthr/sounds/XC564230_00000.wav,Sage Thrasher,,564230,multi,https://xeno-canto.org/564230,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/sagthr/sounds/XC512251_00044.wav,Sage Thrasher,,512251,multi,https://xeno-canto.org/512251,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/savspa/sounds/XC574945_00000.wav,Savannah Sparrow,,574945,multi,https://xeno-canto.org/574945,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/savspa/sounds/XC574944_00026.wav,Savannah Sparrow,,574944,multi,https://xeno-canto.org/574944,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/savspa/sounds/XC534765_00045.wav,Savannah Sparrow,,534765,multi,https://xeno-canto.org/534765,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/savspa/sounds/XC465400_00084.wav,Savannah Sparrow,,465400,multi,https://xeno-canto.org/465400,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/saypho/sounds/XC549448_00004.wav,Say's Phoebe,,549448,multi,https://xeno-canto.org/549448,MultimodalBirds,https://zenodo.org/records/17633387,1
+data/00_setup/multi/multimodalbirds/data/saypho/sounds/XC539911_00001.wav,Say's Phoebe,,539911,multi,https://xeno-canto.org/539911,MultimodalBirds,https://zenodo.org/records/17633387,1
+data/00_setup/multi/multimodalbirds/data/saypho/sounds/XC509625_00014.wav,Say's Phoebe,,509625,multi,https://xeno-canto.org/509625,MultimodalBirds,https://zenodo.org/records/17633387,1
+data/00_setup/multi/multimodalbirds/data/saypho/sounds/XC539294_00019.wav,Say's Phoebe,,539294,multi,https://xeno-canto.org/539294,MultimodalBirds,https://zenodo.org/records/17633387,1
+data/00_setup/multi/multimodalbirds/data/scatan/sounds/XC579106_00008.wav,Scarlet Tanager,,579106,multi,https://xeno-canto.org/579106,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/scatan/sounds/XC444967_00015.wav,Scarlet Tanager,,444967,multi,https://xeno-canto.org/444967,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/scatan/sounds/XC572254_00007.wav,Scarlet Tanager,,572254,multi,https://xeno-canto.org/572254,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/scatan/sounds/XC572720_00000.wav,Scarlet Tanager,,572720,multi,https://xeno-canto.org/572720,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/sheowl/sounds/XC557488_00145.wav,Short-eared Owl,,557488,multi,https://xeno-canto.org/557488,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/sheowl/sounds/XC552111_00046.wav,Short-eared Owl,,552111,multi,https://xeno-canto.org/552111,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/sheowl/sounds/XC557487_00059.wav,Short-eared Owl,,557487,multi,https://xeno-canto.org/557487,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/sheowl/sounds/XC571737_00019.wav,Short-eared Owl,,571737,multi,https://xeno-canto.org/571737,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/snobun/sounds/XC540982_00119.wav,Snow Bunting,,540982,multi,https://xeno-canto.org/540982,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/snobun/sounds/XC539157_00015.wav,Snow Bunting,,539157,multi,https://xeno-canto.org/539157,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/snobun/sounds/XC521172_00003.wav,Snow Bunting,,521172,multi,https://xeno-canto.org/521172,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/snobun/sounds/XC535588_00018.wav,Snow Bunting,,535588,multi,https://xeno-canto.org/535588,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/snogoo/sounds/XC509692_00040.wav,Snow Goose,,509692,multi,https://xeno-canto.org/509692,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/snogoo/sounds/XC509691_00040.wav,Snow Goose,,509691,multi,https://xeno-canto.org/509691,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/snogoo/sounds/XC509693_00001.wav,Snow Goose,,509693,multi,https://xeno-canto.org/509693,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/snogoo/sounds/XC509698_00054.wav,Snow Goose,,509698,multi,https://xeno-canto.org/509698,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/sonspa/sounds/XC575025_00000.wav,Song Sparrow,,575025,multi,https://xeno-canto.org/575025,MultimodalBirds,https://zenodo.org/records/17633387,1
+data/00_setup/multi/multimodalbirds/data/sonspa/sounds/XC196037_00000.wav,Song Sparrow,,196037,multi,https://xeno-canto.org/196037,MultimodalBirds,https://zenodo.org/records/17633387,1
+data/00_setup/multi/multimodalbirds/data/sonspa/sounds/XC142620_00000.wav,Song Sparrow,,142620,multi,https://xeno-canto.org/142620,MultimodalBirds,https://zenodo.org/records/17633387,1
+data/00_setup/multi/multimodalbirds/data/sonspa/sounds/XC374048_00000.wav,Song Sparrow,,374048,multi,https://xeno-canto.org/374048,MultimodalBirds,https://zenodo.org/records/17633387,1
+data/00_setup/multi/multimodalbirds/data/spotow/sounds/XC109660_00000.wav,Spotted Towhee,,109660,multi,https://xeno-canto.org/109660,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/spotow/sounds/XC11498_00016.wav,Spotted Towhee,,11498,multi,https://xeno-canto.org/11498,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/spotow/sounds/XC126673_00020.wav,Spotted Towhee,,126673,multi,https://xeno-canto.org/126673,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/spotow/sounds/XC583340_00081.wav,Spotted Towhee,,583340,multi,https://xeno-canto.org/583340,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/swathr/sounds/XC575492_00037.wav,Swainson's Thrush,,575492,multi,https://xeno-canto.org/575492,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/swathr/sounds/XC267737_00060.wav,Swainson's Thrush,,267737,multi,https://xeno-canto.org/267737,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/swathr/sounds/XC579698_00018.wav,Swainson's Thrush,,579698,multi,https://xeno-canto.org/579698,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/swathr/sounds/XC269054_00000.wav,Swainson's Thrush,,269054,multi,https://xeno-canto.org/269054,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/truswa/sounds/XC518768_00002.wav,Trumpeter Swan,,518768,multi,https://xeno-canto.org/518768,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/truswa/sounds/XC518767_00104.wav,Trumpeter Swan,,518767,multi,https://xeno-canto.org/518767,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/truswa/sounds/XC523509_00012.wav,Trumpeter Swan,,523509,multi,https://xeno-canto.org/523509,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/truswa/sounds/XC518768_00018.wav,Trumpeter Swan,,518768,multi,https://xeno-canto.org/518768,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/tuftit/sounds/XC572375_00002.wav,Tufted Titmouse,,572375,multi,https://xeno-canto.org/572375,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/tuftit/sounds/XC70950_00005.wav,Tufted Titmouse,,70950,multi,https://xeno-canto.org/70950,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/tuftit/sounds/XC388720_00010.wav,Tufted Titmouse,,388720,multi,https://xeno-canto.org/388720,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/tuftit/sounds/XC363521_00000.wav,Tufted Titmouse,,363521,multi,https://xeno-canto.org/363521,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/veery/sounds/XC524508_00013.wav,Veery,,524508,multi,https://xeno-canto.org/524508,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/veery/sounds/XC433588_00000.wav,Veery,,433588,multi,https://xeno-canto.org/433588,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/veery/sounds/XC572488_00038.wav,Veery,,572488,multi,https://xeno-canto.org/572488,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/veery/sounds/XC571805_00009.wav,Veery,,571805,multi,https://xeno-canto.org/571805,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/vesspa/sounds/XC539424_00023.wav,Vesper Sparrow,,539424,multi,https://xeno-canto.org/539424,MultimodalBirds,https://zenodo.org/records/17633387,1
+data/00_setup/multi/multimodalbirds/data/vesspa/sounds/XC539420_00046.wav,Vesper Sparrow,,539420,multi,https://xeno-canto.org/539420,MultimodalBirds,https://zenodo.org/records/17633387,1
+data/00_setup/multi/multimodalbirds/data/vesspa/sounds/XC556522_00002.wav,Vesper Sparrow,,556522,multi,https://xeno-canto.org/556522,MultimodalBirds,https://zenodo.org/records/17633387,1
+data/00_setup/multi/multimodalbirds/data/vesspa/sounds/XC556523_00018.wav,Vesper Sparrow,,556523,multi,https://xeno-canto.org/556523,MultimodalBirds,https://zenodo.org/records/17633387,1
+data/00_setup/multi/multimodalbirds/data/vigswa/sounds/XC575311_00004.wav,Violet-green Swallow,,575311,multi,https://xeno-canto.org/575311,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/vigswa/sounds/XC575299_00037.wav,Violet-green Swallow,,575299,multi,https://xeno-canto.org/575299,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/vigswa/sounds/XC575301_00003.wav,Violet-green Swallow,,575301,multi,https://xeno-canto.org/575301,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/vigswa/sounds/XC512415_00032.wav,Violet-green Swallow,,512415,multi,https://xeno-canto.org/512415,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/warvir/sounds/XC575831_00000.wav,Warbling Vireo,,575831,multi,https://xeno-canto.org/575831,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/warvir/sounds/XC538109_00027.wav,Warbling Vireo,,538109,multi,https://xeno-canto.org/538109,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/warvir/sounds/XC423138_00010.wav,Warbling Vireo,,423138,multi,https://xeno-canto.org/423138,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/warvir/sounds/XC575609_00000.wav,Warbling Vireo,,575609,multi,https://xeno-canto.org/575609,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/wesblu/sounds/XC552950_00018.wav,Western Bluebird,,552950,multi,https://xeno-canto.org/552950,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/wesblu/sounds/XC571075_00029.wav,Western Bluebird,,571075,multi,https://xeno-canto.org/571075,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/wesblu/sounds/XC511017_00047.wav,Western Bluebird,,511017,multi,https://xeno-canto.org/511017,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/wesblu/sounds/XC552950_00019.wav,Western Bluebird,,552950,multi,https://xeno-canto.org/552950,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/wesgre/sounds/XC581827_00006.wav,Western Grebe,,581827,multi,https://xeno-canto.org/581827,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/wesgre/sounds/XC527695_00037.wav,Western Grebe,,527695,multi,https://xeno-canto.org/527695,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/wesgre/sounds/XC527683_00006.wav,Western Grebe,,527683,multi,https://xeno-canto.org/527683,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/wesgre/sounds/XC527669_00055.wav,Western Grebe,,527669,multi,https://xeno-canto.org/527669,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/wesmea/sounds/XC442211_00000.wav,Western Meadowlark,,442211,multi,https://xeno-canto.org/442211,MultimodalBirds,https://zenodo.org/records/17633387,1
+data/00_setup/multi/multimodalbirds/data/wesmea/sounds/XC554565_00035.wav,Western Meadowlark,,554565,multi,https://xeno-canto.org/554565,MultimodalBirds,https://zenodo.org/records/17633387,1
+data/00_setup/multi/multimodalbirds/data/wesmea/sounds/XC544026_00001.wav,Western Meadowlark,,544026,multi,https://xeno-canto.org/544026,MultimodalBirds,https://zenodo.org/records/17633387,1
+data/00_setup/multi/multimodalbirds/data/wesmea/sounds/XC156724_00000.wav,Western Meadowlark,,156724,multi,https://xeno-canto.org/156724,MultimodalBirds,https://zenodo.org/records/17633387,1
+data/00_setup/multi/multimodalbirds/data/westan/sounds/XC539763_00000.wav,Western Tanager,,539763,multi,https://xeno-canto.org/539763,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/westan/sounds/XC562357_00010.wav,Western Tanager,,562357,multi,https://xeno-canto.org/562357,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/westan/sounds/XC558376_00005.wav,Western Tanager,,558376,multi,https://xeno-canto.org/558376,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/westan/sounds/XC537679_00015.wav,Western Tanager,,537679,multi,https://xeno-canto.org/537679,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/wewpew/sounds/XC542237_00000.wav,Western Wood Pewee,,542237,multi,https://xeno-canto.org/542237,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/wewpew/sounds/XC577489_00000.wav,Western Wood Pewee,,577489,multi,https://xeno-canto.org/577489,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/wewpew/sounds/XC495246_00015.wav,Western Wood Pewee,,495246,multi,https://xeno-canto.org/495246,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/wewpew/sounds/XC586940_00039.wav,Western Wood Pewee,,586940,multi,https://xeno-canto.org/586940,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/whbnut/sounds/XC544060_00011.wav,White-breasted Nuthatch,,544060,multi,https://xeno-canto.org/544060,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/whbnut/sounds/XC511631_00010.wav,White-breasted Nuthatch,,511631,multi,https://xeno-canto.org/511631,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/whbnut/sounds/XC348600_00015.wav,White-breasted Nuthatch,,348600,multi,https://xeno-canto.org/348600,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/whbnut/sounds/XC556595_00016.wav,White-breasted Nuthatch,,556595,multi,https://xeno-canto.org/556595,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/whcspa/sounds/XC575061_00000.wav,White-crowned Sparrow,,575061,multi,https://xeno-canto.org/575061,MultimodalBirds,https://zenodo.org/records/17633387,1
+data/00_setup/multi/multimodalbirds/data/whcspa/sounds/XC192244_00039.wav,White-crowned Sparrow,,192244,multi,https://xeno-canto.org/192244,MultimodalBirds,https://zenodo.org/records/17633387,1
+data/00_setup/multi/multimodalbirds/data/whcspa/sounds/XC550626_00078.wav,White-crowned Sparrow,,550626,multi,https://xeno-canto.org/550626,MultimodalBirds,https://zenodo.org/records/17633387,1
+data/00_setup/multi/multimodalbirds/data/whcspa/sounds/XC448780_00021.wav,White-crowned Sparrow,,448780,multi,https://xeno-canto.org/448780,MultimodalBirds,https://zenodo.org/records/17633387,1
+data/00_setup/multi/multimodalbirds/data/whtspa/sounds/XC448464_00004.wav,White-throated Sparrow,,448464,multi,https://xeno-canto.org/448464,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/whtspa/sounds/XC77875_00028.wav,White-throated Sparrow,,77875,multi,https://xeno-canto.org/77875,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/whtspa/sounds/XC573785_00043.wav,White-throated Sparrow,,573785,multi,https://xeno-canto.org/573785,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/whtspa/sounds/XC522361_00000.wav,White-throated Sparrow,,522361,multi,https://xeno-canto.org/522361,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/wilfly/sounds/XC565198_00003.wav,Willow Flycatcher,,565198,multi,https://xeno-canto.org/565198,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/wilfly/sounds/XC580050_00021.wav,Willow Flycatcher,,580050,multi,https://xeno-canto.org/580050,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/wilfly/sounds/XC564487_00059.wav,Willow Flycatcher,,564487,multi,https://xeno-canto.org/564487,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/wilfly/sounds/XC509612_00000.wav,Willow Flycatcher,,509612,multi,https://xeno-canto.org/509612,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/wiltur/sounds/XC578133_00000.wav,Wild Turkey,,578133,multi,https://xeno-canto.org/578133,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/wiltur/sounds/XC575588_00095.wav,Wild Turkey,,575588,multi,https://xeno-canto.org/575588,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/wiltur/sounds/XC558952_00084.wav,Wild Turkey,,558952,multi,https://xeno-canto.org/558952,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/wiltur/sounds/XC539775_00001.wav,Wild Turkey,,539775,multi,https://xeno-canto.org/539775,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/winwre3/sounds/XC575300_00009.wav,Winter Wren,,575300,multi,https://xeno-canto.org/575300,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/winwre3/sounds/XC554701_00057.wav,Winter Wren,,554701,multi,https://xeno-canto.org/554701,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/winwre3/sounds/XC566113_00163.wav,Winter Wren,,566113,multi,https://xeno-canto.org/566113,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/winwre3/sounds/XC550241_00017.wav,Winter Wren,,550241,multi,https://xeno-canto.org/550241,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/wlswar/sounds/XC562355_00044.wav,Wilson's Warbler,,562355,multi,https://xeno-canto.org/562355,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/wlswar/sounds/XC512274_00000.wav,Wilson's Warbler,,512274,multi,https://xeno-canto.org/512274,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/wlswar/sounds/XC570347_00002.wav,Wilson's Warbler,,570347,multi,https://xeno-canto.org/570347,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/wlswar/sounds/XC511436_00038.wav,Wilson's Warbler,,511436,multi,https://xeno-canto.org/511436,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/wooscj2/sounds/XC517710_00042.wav,Woodhouse's Scrub Jay,,517710,multi,https://xeno-canto.org/517710,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/wooscj2/sounds/XC588020_00089.wav,Woodhouse's Scrub Jay,,588020,multi,https://xeno-canto.org/588020,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/wooscj2/sounds/XC574654_00049.wav,Woodhouse's Scrub Jay,,574654,multi,https://xeno-canto.org/574654,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/wooscj2/sounds/XC517734_00019.wav,Woodhouse's Scrub Jay,,517734,multi,https://xeno-canto.org/517734,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/woothr/sounds/XC580620_00479.wav,Wood Thrush,,580620,multi,https://xeno-canto.org/580620,MultimodalBirds,https://zenodo.org/records/17633387,1
+data/00_setup/multi/multimodalbirds/data/woothr/sounds/XC561994_00489.wav,Wood Thrush,,561994,multi,https://xeno-canto.org/561994,MultimodalBirds,https://zenodo.org/records/17633387,1
+data/00_setup/multi/multimodalbirds/data/woothr/sounds/XC561864_00021.wav,Wood Thrush,,561864,multi,https://xeno-canto.org/561864,MultimodalBirds,https://zenodo.org/records/17633387,1
+data/00_setup/multi/multimodalbirds/data/woothr/sounds/XC580923_00122.wav,Wood Thrush,,580923,multi,https://xeno-canto.org/580923,MultimodalBirds,https://zenodo.org/records/17633387,1
+data/00_setup/multi/multimodalbirds/data/yehbla/sounds/XC557433_00031.wav,Yellow-headed Blackbird,,557433,multi,https://xeno-canto.org/557433,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/yehbla/sounds/XC545870_00025.wav,Yellow-headed Blackbird,,545870,multi,https://xeno-canto.org/545870,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/yehbla/sounds/XC544065_00016.wav,Yellow-headed Blackbird,,544065,multi,https://xeno-canto.org/544065,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/multi/multimodalbirds/data/yehbla/sounds/XC545859_00032.wav,Yellow-headed Blackbird,,545859,multi,https://xeno-canto.org/545859,MultimodalBirds,https://zenodo.org/records/17633387,0
+data/00_setup/woodpecker/XC118417.ogg,Downy Woodpecker,,118417,commons,https://xeno-canto.org/118417,Jonathon Jongsma,https://creativecommons.org/licenses/by-sa/3.0/,0
+data/00_setup/woodpecker/XC76080.ogg,Downy Woodpecker,,76080,commons,https://xeno-canto.org/76080,Jonathon Jongsma,https://creativecommons.org/licenses/by-sa/3.0/,0
+data/00_setup/birdvox/stimulus_011.wav,Black-throated Blue Warbler,,133250,birdvox,https://xeno-canto.org/133250,Fernand DEROUSSEN,https://creativecommons.org/licenses/by-nc-nd/3.0/,0
+data/00_setup/birdvox/stimulus_012.wav,Black-throated Blue Warbler,,100709,birdvox,https://xeno-canto.org/100709,Daniel Lane,https://creativecommons.org/licenses/by-nc-nd/2.5/,0
+data/00_setup/birdvox/stimulus_013.wav,Black-throated Blue Warbler,,420878,birdvox,https://xeno-canto.org/420878,GABRIEL LEITE,https://creativecommons.org/licenses/by-nc-sa/4.0/,0
+data/00_setup/birdvox/stimulus_014.wav,Black-throated Blue Warbler,,103268,birdvox,https://xeno-canto.org/103268,Mike Nelson,https://creativecommons.org/licenses/by-nc-nd/2.5/,0
+data/00_setup/birdvox/stimulus_051.wav,Prairie Warbler,,77285,birdvox,https://xeno-canto.org/77285,Mike Nelson,https://creativecommons.org/licenses/by-nc-nd/2.5/,0
+data/00_setup/birdvox/stimulus_052.wav,Prairie Warbler,,197299,birdvox,https://xeno-canto.org/197299,Paul Marvin,https://creativecommons.org/licenses/by-nc-sa/4.0/,0
+data/00_setup/birdvox/stimulus_053.wav,Prairie Warbler,,179844,birdvox,https://xeno-canto.org/179844,Dan Lane,https://creativecommons.org/licenses/by-nc-sa/4.0/,0
+data/00_setup/birdvox/stimulus_054.wav,Prairie Warbler,,130984,birdvox,https://xeno-canto.org/130984,Mike Nelson,https://creativecommons.org/licenses/by-nc-sa/3.0/,0
+data/00_setup/birdvox/stimulus_071.wav,Sora,,376001,birdvox,https://xeno-canto.org/376001,Lars Adler Krogh,https://creativecommons.org/licenses/by-nc-sa/4.0/,0
+data/00_setup/birdvox/stimulus_072.wav,Sora,,325926,birdvox,https://xeno-canto.org/325926,James Bradley,https://creativecommons.org/licenses/by-nc-sa/4.0/,0
+data/00_setup/birdvox/stimulus_073.wav,Sora,,153352,birdvox,https://xeno-canto.org/153352,Bird Studies Canada - Prairie and Parkland Marsh Monitoring Program (PPMMP),https://creativecommons.org/licenses/by-nc-nd/3.0/,0
+data/00_setup/birdvox/stimulus_074.wav,Sora,,354998,birdvox,https://xeno-canto.org/354998,Thomas Magarian,https://creativecommons.org/licenses/by-nc-sa/4.0/,0
+data/05_program_search/v3/full/2160664.wav,Yellow-browed Warbler,黄眉柳莺,inat-400683821,inat,https://www.inaturalist.org/observations/400683821,xunbaixun,https://creativecommons.org/licenses/by-nc/4.0/,0
+data/05_program_search/v3/full/1565189.wav,White-breasted Waterhen,白胸苦恶鸟,inat-297218728,inat,https://www.inaturalist.org/observations/297218728,nhaass,https://creativecommons.org/licenses/by-nc/4.0/,0
+data/05_program_search/v3/full/1258944.wav,Little Grebe,小䴙䴘,inat-253476057,inat,https://www.inaturalist.org/observations/253476057,islander_iskander,https://creativecommons.org/licenses/by-nc/4.0/,0
+data/05_program_search/v3/full/1384767.wav,Black-crowned Night-Heron,夜鹭,inat-271722726,inat,https://www.inaturalist.org/observations/271722726,wsowls,https://creativecommons.org/licenses/by-nc/4.0/,0
+data/05_program_search/v3/full/2076425.wav,Brownish-flanked Bush Warbler,强脚树莺,inat-382423361,inat,https://www.inaturalist.org/observations/382423361,david_guo618,https://creativecommons.org/licenses/by-nc/4.0/,0
+data/05_program_search/v3/full/1332811.wav,Eurasian Nuthatch,普通䴓,inat-265164350,inat,https://www.inaturalist.org/observations/265164350,antongsky,https://creativecommons.org/licenses/by-nc/4.0/,0
+data/05_program_search/v3/full/1565729.wav,White-breasted Waterhen,白胸苦恶鸟,inat-297313300,inat,https://www.inaturalist.org/observations/297313300,miles1221,https://creativecommons.org/licenses/by-nc/4.0/,0
+data/05_program_search/v3/full/2213124.wav,Vinous-throated Parrotbill,棕头鸦雀,inat-411561352,inat,https://www.inaturalist.org/observations/411561352,redpandacat,https://creativecommons.org/licenses/by-nc-sa/4.0/,0
+data/05_program_search/v3/full/1451658.wav,Common Kingfisher,普通翠鸟,inat-279851639,inat,https://www.inaturalist.org/observations/279851639,hsieh_will,https://creativecommons.org/licenses/by-nc/4.0/,0
+data/05_program_search/v3/full/1579862.wav,Ring-necked Pheasant,雉鸡,inat-300611404,inat,https://www.inaturalist.org/observations/300611404,maximion,https://creativecommons.org/licenses/by-nc/4.0/,0
+data/05_program_search/v3/full/1135980.wav,Collared Finchbill,领雀嘴鹎,inat-230118590,inat,https://www.inaturalist.org/observations/230118590,chengqianzheng,https://creativecommons.org/licenses/by-nc/4.0/,0
+data/05_program_search/v3/full/1547391.wav,Ring-necked Pheasant,雉鸡,inat-284045923,inat,https://www.inaturalist.org/observations/284045923,virfolk,https://creativecommons.org/licenses/by-nc/4.0/,0
+data/05_program_search/v3/full/1969362.wav,Oriental Scops-Owl,东方角鸮,inat-363899350,inat,https://www.inaturalist.org/observations/363899350,wresy,https://creativecommons.org/licenses/by-nc/4.0/,0
+data/05_program_search/v3/full/1919747.wav,Yellow-browed Warbler,黄眉柳莺,inat-357434094,inat,https://www.inaturalist.org/observations/357434094,theeastwind1854,https://creativecommons.org/licenses/by-nc/4.0/,0
+data/05_program_search/v3/full/2074941.wav,Oriental Scops-Owl,东方角鸮,inat-382032106,inat,https://www.inaturalist.org/observations/382032106,ys_z,https://creativecommons.org/licenses/by-nc/4.0/,0
+data/05_program_search/v3/full/1343872.wav,Yellow-bellied Prinia,黄腹山鹪莺,inat-266319107,inat,https://www.inaturalist.org/observations/266319107,goose_way,https://creativecommons.org/licenses/by-nc/4.0/,0
+data/05_program_search/v3/full/2112378.wav,White-browed Laughingthrush,白颊噪鹛,inat-389860873,inat,https://www.inaturalist.org/observations/389860873,human_ecologist,https://creativecommons.org/licenses/by-nc/4.0/,0
+data/05_program_search/v3/full/2012124.wav,Oriental Scops-Owl,东方角鸮,inat-370057029,inat,https://www.inaturalist.org/observations/370057029,wsowls,https://creativecommons.org/licenses/by-nc/4.0/,0
+data/05_program_search/v3/full/1555362.wav,Ring-necked Pheasant,雉鸡,inat-295290680,inat,https://www.inaturalist.org/observations/295290680,wresy,https://creativecommons.org/licenses/by-nc/4.0/,0
+data/05_program_search/v3/full/1982159.wav,Manchurian Bush Warbler,远东树莺,inat-365614334,inat,https://www.inaturalist.org/observations/365614334,zcguoxia,https://creativecommons.org/licenses/by-nc/4.0/,0
+data/05_program_search/v3/full/1694150.wav,Black Kite,黑鸢,inat-326548616,inat,https://www.inaturalist.org/observations/326548616,naturalist135592,https://creativecommons.org/licenses/by-nc/4.0/,0
+data/05_program_search/v3/full/1597535.wav,Chinese Bamboo-Partridge,灰胸竹鸡,inat-304732906,inat,https://www.inaturalist.org/observations/304732906,tongks22,https://creativecommons.org/licenses/by/4.0/,0
+data/05_program_search/v3/full/2206451.wav,Vinous-throated Parrotbill,棕头鸦雀,inat-410294835,inat,https://www.inaturalist.org/observations/410294835,wresy,https://creativecommons.org/licenses/by-nc/4.0/,0
+data/05_program_search/v3/full/1908403.wav,Yellow-browed Warbler,黄眉柳莺,inat-355993106,inat,https://www.inaturalist.org/observations/355993106,zhangnuan,https://creativecommons.org/licenses/by-nc/4.0/,0
+data/05_program_search/v3/full/1825085.wav,Eurasian Hoopoe,戴胜,inat-345417103,inat,https://www.inaturalist.org/observations/345417103,chanzhifengyun,https://creativecommons.org/licenses/by-nc/4.0/,0
+data/05_program_search/v3/full/1489731.wav,Spotted Dove,珠颈斑鸠,inat-284780750,inat,https://www.inaturalist.org/observations/284780750,quyksilver,https://creativecommons.org/licenses/by-nc/4.0/,0
+data/05_program_search/v3/full/2168810.wav,Black Kite,黑鸢,inat-402591050,inat,https://www.inaturalist.org/observations/402591050,uou,https://creativecommons.org/licenses/by-nc/4.0/,0
+data/05_program_search/v3/full/1504635.wav,Black-crowned Night-Heron,夜鹭,inat-286754154,inat,https://www.inaturalist.org/observations/286754154,aermazi,https://creativecommons.org/licenses/by-nc/4.0/,0
+data/05_program_search/v3/full/1489727.wav,White Wagtail,白鹡鸰,inat-284780004,inat,https://www.inaturalist.org/observations/284780004,quyksilver,https://creativecommons.org/licenses/by-nc/4.0/,0
+data/05_program_search/v3/full/2229982.wav,Masked Laughingthrush,黑脸噪鹛,inat-414857934,inat,https://www.inaturalist.org/observations/414857934,vhdvhd,https://creativecommons.org/licenses/by-nc/4.0/,0
+data/05_program_search/v3/full/1872693.wav,Red-billed Leiothrix,红嘴相思鸟,inat-351656604,inat,https://www.inaturalist.org/observations/351656604,redpandacat,https://creativecommons.org/licenses/by-nc-sa/4.0/,0
+data/05_program_search/v3/full/2070860.wav,Oriental Scops-Owl,东方角鸮,inat-381096436,inat,https://www.inaturalist.org/observations/381096436,renko30830,https://creativecommons.org/licenses/by-nc-sa/4.0/,0
+data/05_program_search/v3/full/1284285.wav,Spotted Dove,珠颈斑鸠,inat-258205571,inat,https://www.inaturalist.org/observations/258205571,cgyo,https://creativecommons.org/licenses/by-nc/4.0/,0
+data/05_program_search/v3/full/2243769.wav,Yellow-browed Warbler,黄眉柳莺,inat-417411527,inat,https://www.inaturalist.org/observations/417411527,richardlitt,https://creativecommons.org/licenses/by/4.0/,0
+data/05_program_search/v3/full/1443881.wav,Eurasian Hoopoe,戴胜,inat-278907434,inat,https://www.inaturalist.org/observations/278907434,hsieh_will,https://creativecommons.org/licenses/by-nc/4.0/,0
+data/05_program_search/v3/full/1328770.wav,Daurian Redstart,北红尾鸲,inat-264791477,inat,https://www.inaturalist.org/observations/264791477,onikiri,https://creativecommons.org/licenses/by-nc/4.0/,0
+data/05_program_search/v3/full/1801042.wav,Yellow-bellied Prinia,黄腹山鹪莺,inat-342355988,inat,https://www.inaturalist.org/observations/342355988,liboheng_reborn,https://creativecommons.org/licenses/by-nc/4.0/,0
+data/05_program_search/v3/full/2066446.wav,Common Tailorbird,长尾缝叶莺,inat-380197316,inat,https://www.inaturalist.org/observations/380197316,passby,https://creativecommons.org/licenses/by-nc/4.0/,0
+data/05_program_search/v3/full/2211657.wav,Chinese Hwamei,画眉,inat-411272785,inat,https://www.inaturalist.org/observations/411272785,vhdvhd,https://creativecommons.org/licenses/by-nc/4.0/,0
+data/05_program_search/v3/full/2066799.wav,Brownish-flanked Bush Warbler,强脚树莺,inat-380275366,inat,https://www.inaturalist.org/observations/380275366,amarzee,https://creativecommons.org/licenses/by-nc/4.0/,0
+data/05_program_search/v3/full/2000636.wav,Common Cuckoo,大杜鹃,inat-368235972,inat,https://www.inaturalist.org/observations/368235972,koubai,https://creativecommons.org/licenses/by-nc/4.0/,0
+data/05_program_search/v3/full/1811626.wav,White-breasted Waterhen,白胸苦恶鸟,inat-343639446,inat,https://www.inaturalist.org/observations/343639446,guanmushan,https://creativecommons.org/licenses/by-nc/4.0/,0
+data/05_program_search/v3/full/1129105.wav,Chinese Hwamei,画眉,inat-228736584,inat,https://www.inaturalist.org/observations/228736584,yangshu,https://creativecommons.org/licenses/by-nc/4.0/,0
+data/05_program_search/v3/full/1507935.wav,Yellow-bellied Prinia,黄腹山鹪莺,inat-287257671,inat,https://www.inaturalist.org/observations/287257671,smalltown_huang,https://creativecommons.org/licenses/by-nc/4.0/,0
+data/05_program_search/v3/full/1498251.wav,Chinese Bamboo-Partridge,灰胸竹鸡,inat-285875882,inat,https://www.inaturalist.org/observations/285875882,helios-,https://creativecommons.org/licenses/by-nc/4.0/,0
+data/05_program_search/v3/full/1505159.wav,Chinese Hwamei,画眉,inat-286821497,inat,https://www.inaturalist.org/observations/286821497,orcinusss,https://creativecommons.org/licenses/by-nc/4.0/,0
+data/05_program_search/v3/full/1545172.wav,Eurasian Moorhen,黑水鸡,inat-293362151,inat,https://www.inaturalist.org/observations/293362151,wresy,https://creativecommons.org/licenses/by-nc/4.0/,0
+data/05_program_search/v3/full/1822266.wav,Ring-necked Pheasant,雉鸡,inat-345068814,inat,https://www.inaturalist.org/observations/345068814,alexander_naumov,https://creativecommons.org/licenses/by-nc/4.0/,0
+data/05_program_search/v3/full/853222.wav,Oriental Magpie,喜鹊,inat-192510085,inat,https://www.inaturalist.org/observations/192510085,dytiscidae_wang,https://creativecommons.org/licenses/by-nc/4.0/,0
+data/05_program_search/v3/full/1618114.wav,Black-crowned Night-Heron,夜鹭,inat-309696530,inat,https://www.inaturalist.org/observations/309696530,hsieh_will,https://creativecommons.org/licenses/by-nc/4.0/,0
+data/05_program_search/v3/full/2227203.wav,Masked Laughingthrush,黑脸噪鹛,inat-414334565,inat,https://www.inaturalist.org/observations/414334565,campbellfmh,https://creativecommons.org/licenses/by-nc/4.0/,0
+data/05_program_search/v3/full/1583685.wav,Common Swift,普通雨燕,inat-301483691,inat,https://www.inaturalist.org/observations/301483691,orcinusss,https://creativecommons.org/licenses/by-nc/4.0/,0
+data/05_program_search/v3/full/1550907.wav,Chinese Hwamei,画眉,inat-294488191,inat,https://www.inaturalist.org/observations/294488191,ribencamellia,https://creativecommons.org/licenses/by-sa/4.0/,0
+data/05_program_search/v3/full/1723662.wav,Gray Heron,苍鹭,inat-331931596,inat,https://www.inaturalist.org/observations/331931596,aricafoix,https://creativecommons.org/licenses/by-nc-sa/4.0/,0
+data/05_program_search/v3/full/1827821.wav,Black Kite,黑鸢,inat-345777300,inat,https://www.inaturalist.org/observations/345777300,alinehorikawa,https://creativecommons.org/licenses/by-nc/4.0/,0
+data/05_program_search/v3/full/1826644.wav,Asian Tit,大山雀,inat-345620844,inat,https://www.inaturalist.org/observations/345620844,robinhan,https://creativecommons.org/licenses/by-nc/4.0/,0
+data/05_program_search/v3/full/1666235.wav,Red-billed Blue-Magpie,红嘴蓝鹊,inat-320558961,inat,https://www.inaturalist.org/observations/320558961,jianglei,https://creativecommons.org/licenses/by-nc/4.0/,0
+data/05_program_search/v3/full/1860866.wav,White-breasted Waterhen,白胸苦恶鸟,inat-349978039,inat,https://www.inaturalist.org/observations/349978039,hc-mctang,https://creativecommons.org/licenses/by-nc/4.0/,0
+data/05_program_search/v3/full/1489737.wav,Oriental Greenfinch,金翅雀,inat-284780763,inat,https://www.inaturalist.org/observations/284780763,quyksilver,https://creativecommons.org/licenses/by-nc/4.0/,0
+data/05_program_search/v3/full/2002299.wav,Asian Tit,大山雀,inat-368514414,inat,https://www.inaturalist.org/observations/368514414,wsowls,https://creativecommons.org/licenses/by-nc/4.0/,0
+data/05_program_search/v3/full/1256603.wav,Oriental Magpie,喜鹊,inat-252935156,inat,https://www.inaturalist.org/observations/252935156,evatutin,https://creativecommons.org/licenses/by-nc/4.0/,0
+data/05_program_search/v3/full/1743068.wav,Oriental Greenfinch,金翅雀,inat-335050218,inat,https://www.inaturalist.org/observations/335050218,caiyongchen,https://creativecommons.org/licenses/by-nc/4.0/,0
+data/05_program_search/v3/full/2034199.wav,Common Cuckoo,大杜鹃,inat-373838348,inat,https://www.inaturalist.org/observations/373838348,lhurteau,https://creativecommons.org/licenses/by-nc/4.0/,0
+data/05_program_search/v3/full/2012866.wav,Indian Cuckoo,四声杜鹃,inat-370180689,inat,https://www.inaturalist.org/observations/370180689,transistor_0514,https://creativecommons.org/licenses/by-nc/4.0/,0
+data/05_program_search/v3/full/1867355.wav,Eurasian Nuthatch,普通䴓,inat-350821936,inat,https://www.inaturalist.org/observations/350821936,aricafoix,https://creativecommons.org/licenses/by-nc/4.0/,0
+data/05_program_search/v3/full/1068348.wav,White Wagtail,白鹡鸰,inat-219261331,inat,https://www.inaturalist.org/observations/219261331,koubai,https://creativecommons.org/licenses/by-nc/4.0/,0
+data/05_program_search/v3/full/2011542.wav,Azure-winged Magpie,灰喜鹊,inat-369949802,inat,https://www.inaturalist.org/observations/369949802,theeastwind1854,https://creativecommons.org/licenses/by-nc/4.0/,0
+data/05_program_search/v3/full/1992374.wav,Manchurian Bush Warbler,远东树莺,inat-366979720,inat,https://www.inaturalist.org/observations/366979720,hugo-sun,https://creativecommons.org/licenses/by-nc/4.0/,0
+data/05_program_search/v3/full/1822172.wav,Masked Laughingthrush,黑脸噪鹛,inat-345054755,inat,https://www.inaturalist.org/observations/345054755,a1ekxs,https://creativecommons.org/licenses/by-nc/4.0/,0
+data/05_program_search/v3/full/2048383.wav,Azure-winged Magpie,灰喜鹊,inat-376471093,inat,https://www.inaturalist.org/observations/376471093,minibambou,https://creativecommons.org/licenses/by-nc/4.0/,0
+data/05_program_search/v3/full/1489740.wav,Light-vented Bulbul,白头鹎,inat-284780767,inat,https://www.inaturalist.org/observations/284780767,quyksilver,https://creativecommons.org/licenses/by-nc/4.0/,0
+data/05_program_search/v3/full/2038235.wav,Asian Koel,噪鹃,inat-374517194,inat,https://www.inaturalist.org/observations/374517194,asteroidia-striatus,https://creativecommons.org/licenses/by-nc/4.0/,0
+data/05_program_search/v3/full/1940534.wav,Asian Tit,大山雀,inat-360175040,inat,https://www.inaturalist.org/observations/360175040,wresy,https://creativecommons.org/licenses/by-nc/4.0/,0
+data/05_program_search/v3/full/1442164.wav,Eurasian Hoopoe,戴胜,inat-278677016,inat,https://www.inaturalist.org/observations/278677016,sebgreen,https://creativecommons.org/licenses/by-nc/4.0/,0
+data/05_program_search/v3/full/1856543.wav,Asian Koel,噪鹃,inat-349492630,inat,https://www.inaturalist.org/observations/349492630,lynxisme,https://creativecommons.org/licenses/by/4.0/,0
+data/05_program_search/v3/full/2147019.wav,Large-billed Crow,大嘴乌鸦,inat-397373020,inat,https://www.inaturalist.org/observations/397373020,naturalistnkc,https://creativecommons.org/licenses/by-nc/4.0/,0
+data/05_program_search/v3/full/2225785.wav,Swinhoe's White-eye,暗绿绣眼鸟,inat-414097988,inat,https://www.inaturalist.org/observations/414097988,vhdvhd,https://creativecommons.org/licenses/by-nc/4.0/,0
+data/05_program_search/v3/full/2046765.wav,Manchurian Bush Warbler,远东树莺,inat-376110108,inat,https://www.inaturalist.org/observations/376110108,mike_yan,https://creativecommons.org/licenses/by-nc/4.0/,0
+data/05_program_search/v3/full/1660045.wav,Chinese Bamboo-Partridge,灰胸竹鸡,inat-319272067,inat,https://www.inaturalist.org/observations/319272067,koubai,https://creativecommons.org/licenses/by-nc/4.0/,0
+data/05_program_search/v3/full/1526319.wav,Common Swift,普通雨燕,inat-290036512,inat,https://www.inaturalist.org/observations/290036512,renko30830,https://creativecommons.org/licenses/by-nc-sa/4.0/,0
+data/05_program_search/v3/full/1710698.wav,Great Spotted Woodpecker,大斑啄木鸟,inat-329834189,inat,https://www.inaturalist.org/observations/329834189,amuro33,https://creativecommons.org/licenses/by-nc/4.0/,0
+data/05_program_search/v3/full/894079.wav,Eurasian Tree Sparrow,树麻雀,inat-198958568,inat,https://www.inaturalist.org/observations/198958568,goose_way,https://creativecommons.org/licenses/by-nc/4.0/,0
+data/05_program_search/v3/full/1489736.wav,Oriental Magpie,喜鹊,inat-284780762,inat,https://www.inaturalist.org/observations/284780762,quyksilver,https://creativecommons.org/licenses/by-nc/4.0/,0
+data/05_program_search/v3/full/1947673.wav,Asian Tit,大山雀,inat-361111612,inat,https://www.inaturalist.org/observations/361111612,lzerl,https://creativecommons.org/licenses/by-nc/4.0/,0
+data/05_program_search/v3/full/189790.wav,Little Grebe,小䴙䴘,inat-74320952,inat,https://www.inaturalist.org/observations/74320952,zinogre,https://creativecommons.org/licenses/by/4.0/,0
+data/05_program_search/v3/full/2118340.wav,Common Swift,普通雨燕,inat-391090129,inat,https://www.inaturalist.org/observations/391090129,aden_x,https://creativecommons.org/licenses/by-nc/4.0/,0
+data/05_program_search/v3/full/697111.wav,Crested Myna,八哥,inat-161609008,inat,https://www.inaturalist.org/observations/161609008,southsand,https://creativecommons.org/licenses/by-nc/4.0/,0
+data/05_program_search/v3/full/2217175.wav,Daurian Redstart,北红尾鸲,inat-412373802,inat,https://www.inaturalist.org/observations/412373802,kbbl,https://creativecommons.org/licenses/by-nc/4.0/,0
+data/05_program_search/v3/full/377020.wav,Gray Heron,苍鹭,inat-109283555,inat,https://www.inaturalist.org/observations/109283555,grechan,https://creativecommons.org/licenses/by-nc-sa/4.0/,0
+data/05_program_search/v3/full/2012828.wav,Spotted Dove,珠颈斑鸠,inat-370172983,inat,https://www.inaturalist.org/observations/370172983,hugo-sun,https://creativecommons.org/licenses/by-nc/4.0/,0
+data/05_program_search/v3/full/1328505.wav,Yellow-billed Grosbeak,黑尾蜡嘴雀,inat-264767579,inat,https://www.inaturalist.org/observations/264767579,dongzhujun,https://creativecommons.org/licenses/by-nc/4.0/,0
+data/05_program_search/v3/full/538995.wav,Gray Heron,苍鹭,inat-135889723,inat,https://www.inaturalist.org/observations/135889723,koki_yamazaki,https://creativecommons.org/licenses/by-nc/4.0/,0
+data/05_program_search/v3/full/1064982.wav,White-browed Laughingthrush,白颊噪鹛,inat-218826394,inat,https://www.inaturalist.org/observations/218826394,redpandacat,https://creativecommons.org/licenses/by-nc-sa/4.0/,0
+data/05_program_search/v3/full/1982782.wav,Greater Coucal,褐翅鸦鹃,inat-365690253,inat,https://www.inaturalist.org/observations/365690253,k0ng,https://creativecommons.org/licenses/by-nc/4.0/,0
+data/05_program_search/v3/full/1777777.wav,Oriental Magpie-Robin,鹊鸲,inat-340118881,inat,https://www.inaturalist.org/observations/340118881,xcy2333,https://creativecommons.org/licenses/by-nc/4.0/,0
+data/05_program_search/v3/full/2227184.wav,Black-crowned Night-Heron,夜鹭,inat-414331966,inat,https://www.inaturalist.org/observations/414331966,campbellfmh,https://creativecommons.org/licenses/by-nc/4.0/,0
+data/05_program_search/v3/full/1787871.wav,Common Kingfisher,普通翠鸟,inat-340856667,inat,https://www.inaturalist.org/observations/340856667,noito12r04,https://creativecommons.org/licenses/by-nc/4.0/,0
+data/05_program_search/v3/full/2215892.wav,Swinhoe's White-eye,暗绿绣眼鸟,inat-412104651,inat,https://www.inaturalist.org/observations/412104651,sidneyc,https://creativecommons.org/licenses/by-nc/4.0/,0
+data/05_program_search/v3/full/1321020.wav,White-browed Laughingthrush,白颊噪鹛,inat-263620426,inat,https://www.inaturalist.org/observations/263620426,skystargazer,https://creativecommons.org/licenses/by-nc/4.0/,0
+data/05_program_search/v3/full/1038985.wav,Common Kingfisher,普通翠鸟,inat-215827076,inat,https://www.inaturalist.org/observations/215827076,chengqianzheng,https://creativecommons.org/licenses/by-nc/4.0/,0
+data/05_program_search/v3/full/2168840.wav,White-browed Laughingthrush,白颊噪鹛,inat-402602838,inat,https://www.inaturalist.org/observations/402602838,eva_shi,https://creativecommons.org/licenses/by-nc/4.0/,0
+data/05_program_search/v3/full/2007340.wav,Greater Coucal,褐翅鸦鹃,inat-369242172,inat,https://www.inaturalist.org/observations/369242172,shibbo,https://creativecommons.org/licenses/by-nc/4.0/,0
+data/05_program_search/v3/full/1762866.wav,Common Myna,家八哥,inat-338045373,inat,https://www.inaturalist.org/observations/338045373,natalie_berdsk,https://creativecommons.org/licenses/by-nc/4.0/,0
+data/05_program_search/v3/full/1998629.wav,Common Cuckoo,大杜鹃,inat-367955668,inat,https://www.inaturalist.org/observations/367955668,guanmushan,https://creativecommons.org/licenses/by-nc/4.0/,0
+data/05_program_search/v3/full/1872664.wav,Gray-headed Woodpecker,灰头绿啄木鸟,inat-351656565,inat,https://www.inaturalist.org/observations/351656565,redpandacat,https://creativecommons.org/licenses/by-nc-sa/4.0/,0
+data/05_program_search/v3/full/1770684.wav,Spotted Dove,珠颈斑鸠,inat-339133681,inat,https://www.inaturalist.org/observations/339133681,xhttttttt,https://creativecommons.org/licenses/by-nc/4.0/,0
+data/05_program_search/v3/full/2235029.wav,Vinous-throated Parrotbill,棕头鸦雀,inat-415810617,inat,https://www.inaturalist.org/observations/415810617,vhdvhd,https://creativecommons.org/licenses/by-nc/4.0/,0
+data/05_program_search/v3/full/1489746.wav,Eurasian Tree Sparrow,树麻雀,inat-284780778,inat,https://www.inaturalist.org/observations/284780778,quyksilver,https://creativecommons.org/licenses/by-nc/4.0/,0
+data/05_program_search/v3/full/352437.wav,Gray Heron,苍鹭,inat-105958956,inat,https://www.inaturalist.org/observations/105958956,mangoverde,https://creativecommons.org/licenses/by-nc/4.0/,0
+data/05_program_search/v3/full/1045847.wav,Red-billed Leiothrix,红嘴相思鸟,inat-216664302,inat,https://www.inaturalist.org/observations/216664302,amarzee,https://creativecommons.org/licenses/by-nc/4.0/,0
+data/05_program_search/v3/full/1802797.wav,Large-billed Crow,大嘴乌鸦,inat-342559891,inat,https://www.inaturalist.org/observations/342559891,stevesheepliu,https://creativecommons.org/licenses/by-nc/4.0/,0
+data/05_program_search/v3/full/1364804.wav,Daurian Redstart,北红尾鸲,inat-269066480,inat,https://www.inaturalist.org/observations/269066480,wsowls,https://creativecommons.org/licenses/by-nc/4.0/,0
+data/05_program_search/v3/full/1346321.wav,Eurasian Nuthatch,普通䴓,inat-258011481,inat,https://www.inaturalist.org/observations/258011481,simonele,https://creativecommons.org/licenses/by/4.0/,0
+data/05_program_search/v3/full/1305362.wav,Marsh Tit,沼泽山雀,inat-261423524,inat,https://www.inaturalist.org/observations/261423524,wangtianshan,https://creativecommons.org/licenses/by-nc/4.0/,0
+data/05_program_search/v3/full/1699505.wav,Common Tailorbird,长尾缝叶莺,inat-327621162,inat,https://www.inaturalist.org/observations/327621162,jxxzlip,https://creativecommons.org/licenses/by-nc/4.0/,0
+data/05_program_search/v3/full/1427317.wav,Eurasian Hoopoe,戴胜,inat-276869241,inat,https://www.inaturalist.org/observations/276869241,wresy,https://creativecommons.org/licenses/by-nc/4.0/,0
+data/05_program_search/v3/full/1425299.wav,Gray-headed Woodpecker,灰头绿啄木鸟,inat-276536185,inat,https://www.inaturalist.org/observations/276536185,sebgreen,https://creativecommons.org/licenses/by-nc/4.0/,0
+data/05_program_search/v3/full/1980126.wav,Marsh Tit,沼泽山雀,inat-365344372,inat,https://www.inaturalist.org/observations/365344372,guanmushan,https://creativecommons.org/licenses/by-nc/4.0/,0
+data/05_program_search/v3/full/1775700.wav,Asian Barred Owlet,斑头鸺鹠,inat-339848414,inat,https://www.inaturalist.org/observations/339848414,xunbaixun,https://creativecommons.org/licenses/by-nc/4.0/,0
+data/05_program_search/v3/full/1989518.wav,Common Cuckoo,大杜鹃,inat-366597251,inat,https://www.inaturalist.org/observations/366597251,liboheng_reborn,https://creativecommons.org/licenses/by-nc/4.0/,0
+data/05_program_search/v3/full/975074.wav,Eurasian Kestrel,红隼,inat-208240544,inat,https://www.inaturalist.org/observations/208240544,chengqianzheng,https://creativecommons.org/licenses/by-nc/4.0/,0
+data/05_program_search/v3/full/1674520.wav,Dusky Warbler,褐柳莺,inat-322379854,inat,https://www.inaturalist.org/observations/322379854,kalvinchan,https://creativecommons.org/publicdomain/zero/1.0/,0
+data/05_program_search/v3/full/1854952.wav,Masked Laughingthrush,黑脸噪鹛,inat-349250621,inat,https://www.inaturalist.org/observations/349250621,wangtianshan,https://creativecommons.org/licenses/by-nc-sa/4.0/,0
+data/05_program_search/v3/full/1829857.wav,Dusky Warbler,褐柳莺,inat-346083470,inat,https://www.inaturalist.org/observations/346083470,donredstart,https://creativecommons.org/licenses/by-nc/4.0/,0
+data/05_program_search/v3/full/1526348.wav,Azure-winged Magpie,灰喜鹊,inat-290040058,inat,https://www.inaturalist.org/observations/290040058,renko30830,https://creativecommons.org/licenses/by-nc-sa/4.0/,0
+data/05_program_search/v3/full/1710507.wav,Black Kite,黑鸢,inat-329784531,inat,https://www.inaturalist.org/observations/329784531,aricafoix,https://creativecommons.org/licenses/by-nc-sa/4.0/,0
+data/05_program_search/v3/full/1570542.wav,Greater Coucal,褐翅鸦鹃,inat-298389233,inat,https://www.inaturalist.org/observations/298389233,hsieh_will,https://creativecommons.org/licenses/by-nc/4.0/,0
+data/05_program_search/v3/full/2033784.wav,Common Swift,普通雨燕,inat-373777240,inat,https://www.inaturalist.org/observations/373777240,zhouziyou,https://creativecommons.org/licenses/by-nc/4.0/,0
+data/05_program_search/v3/full/1783001.wav,Vinous-throated Parrotbill,棕头鸦雀,inat-340425611,inat,https://www.inaturalist.org/observations/340425611,caiyongchen,https://creativecommons.org/licenses/by-nc/4.0/,0
+data/05_program_search/v3/full/2189055.wav,Swinhoe's White-eye,暗绿绣眼鸟,inat-406721514,inat,https://www.inaturalist.org/observations/406721514,sajibbiswas,https://creativecommons.org/licenses/by-nc/4.0/,0
+data/05_program_search/v3/full/1325067.wav,Gray-headed Woodpecker,灰头绿啄木鸟,inat-264248029,inat,https://www.inaturalist.org/observations/264248029,wangtianshan,https://creativecommons.org/licenses/by-nc/4.0/,0
+data/05_program_search/v3/full/1586784.wav,Azure-winged Magpie,灰喜鹊,inat-302265461,inat,https://www.inaturalist.org/observations/302265461,daisyue,https://creativecommons.org/licenses/by-nc/4.0/,0
+data/05_program_search/v3/full/1365288.wav,Eurasian Tree Sparrow,树麻雀,inat-269125877,inat,https://www.inaturalist.org/observations/269125877,redpandacat,https://creativecommons.org/licenses/by-nc-sa/4.0/,0
+data/05_program_search/v3/full/1725310.wav,Marsh Tit,沼泽山雀,inat-332236739,inat,https://www.inaturalist.org/observations/332236739,caiyongchen,https://creativecommons.org/licenses/by-nc/4.0/,0
+data/05_program_search/v3/full/1652866.wav,Greater Coucal,褐翅鸦鹃,inat-317541412,inat,https://www.inaturalist.org/observations/317541412,wresy,https://creativecommons.org/licenses/by-nc/4.0/,0
+data/05_program_search/v3/full/1695157.wav,Red-billed Leiothrix,红嘴相思鸟,inat-326704563,inat,https://www.inaturalist.org/observations/326704563,sunjiao,https://creativecommons.org/licenses/by/4.0/,0
+data/05_program_search/v3/full/1774762.wav,Chinese Bamboo-Partridge,灰胸竹鸡,inat-339709175,inat,https://www.inaturalist.org/observations/339709175,hugo-sun,https://creativecommons.org/licenses/by-nc/4.0/,0
+data/05_program_search/v3/full/2189947.wav,Light-vented Bulbul,白头鹎,inat-406896636,inat,https://www.inaturalist.org/observations/406896636,sajibbiswas,https://creativecommons.org/licenses/by-nc/4.0/,0
+data/05_program_search/v3/full/1781710.wav,Oriental Magpie-Robin,鹊鸲,inat-340356625,inat,https://www.inaturalist.org/observations/340356625,haji-human,https://creativecommons.org/licenses/by-nc/4.0/,0
+data/05_program_search/v3/full/1284263.wav,Oriental Magpie,喜鹊,inat-258197255,inat,https://www.inaturalist.org/observations/258197255,cgyo,https://creativecommons.org/licenses/by-nc/4.0/,0
+data/05_program_search/v3/full/1376242.wav,Yellow-billed Grosbeak,黑尾蜡嘴雀,inat-270584166,inat,https://www.inaturalist.org/observations/270584166,islander_iskander,https://creativecommons.org/publicdomain/zero/1.0/,0
+data/05_program_search/v3/full/1993044.wav,Long-tailed Shrike,棕背伯劳,inat-367067003,inat,https://www.inaturalist.org/observations/367067003,grenous,https://creativecommons.org/licenses/by-nc/4.0/,0
+data/05_program_search/v3/full/1354447.wav,White Wagtail,白鹡鸰,inat-249918191,inat,https://www.inaturalist.org/observations/249918191,easy_to_distinguish,https://creativecommons.org/licenses/by-nc/4.0/,0
+data/05_program_search/v3/full/2056952.wav,Black-naped Oriole,黑枕黄鹂,inat-378198521,inat,https://www.inaturalist.org/observations/378198521,mike_yan,https://creativecommons.org/licenses/by-nc/4.0/,0
+data/05_program_search/v3/full/1305920.wav,Great Spotted Woodpecker,大斑啄木鸟,inat-261509902,inat,https://www.inaturalist.org/observations/261509902,amarzee,https://creativecommons.org/licenses/by-nc/4.0/,0
+data/05_program_search/v3/full/1456860.wav,Asian Barred Owlet,斑头鸺鹠,inat-280472077,inat,https://www.inaturalist.org/observations/280472077,redpandacat,https://creativecommons.org/licenses/by-nc-sa/4.0/,0
+data/05_program_search/v3/full/2038545.wav,Manchurian Bush Warbler,远东树莺,inat-374561174,inat,https://www.inaturalist.org/observations/374561174,linturoad,https://creativecommons.org/licenses/by-nc/4.0/,0
+data/05_program_search/v3/full/2015259.wav,Yellow-bellied Prinia,黄腹山鹪莺,inat-370521873,inat,https://www.inaturalist.org/observations/370521873,iceee,https://creativecommons.org/licenses/by-nc/4.0/,0
+data/05_program_search/v3/full/1801442.wav,Marsh Tit,沼泽山雀,inat-342380640,inat,https://www.inaturalist.org/observations/342380640,ccellphone,https://creativecommons.org/licenses/by-nc/4.0/,0
+data/05_program_search/v3/full/2125407.wav,Brownish-flanked Bush Warbler,强脚树莺,inat-392615387,inat,https://www.inaturalist.org/observations/392615387,taqini,https://creativecommons.org/licenses/by-nc/4.0/,0
+data/05_program_search/v3/full/2001301.wav,Indian Cuckoo,四声杜鹃,inat-368336414,inat,https://www.inaturalist.org/observations/368336414,zinogre,https://creativecommons.org/licenses/by/4.0/,0
+data/05_program_search/v3/full/2149918.wav,Oriental Magpie-Robin,鹊鸲,inat-398075878,inat,https://www.inaturalist.org/observations/398075878,zinogre,https://creativecommons.org/licenses/by/4.0/,0
+data/05_program_search/v3/full/1479911.wav,Light-vented Bulbul,白头鹎,inat-283465578,inat,https://www.inaturalist.org/observations/283465578,xiaodou,https://creativecommons.org/licenses/by-nc/4.0/,0
+data/05_program_search/v3/full/2119549.wav,Long-tailed Shrike,棕背伯劳,inat-391332669,inat,https://www.inaturalist.org/observations/391332669,hugo-sun,https://creativecommons.org/licenses/by-nc/4.0/,0
+data/05_program_search/v3/full/1819148.wav,Red-whiskered Bulbul,红耳鹎,inat-344600379,inat,https://www.inaturalist.org/observations/344600379,ameliahsu,https://creativecommons.org/licenses/by-nc/4.0/,0
+data/05_program_search/v3/full/1434722.wav,Lesser Coucal,小鸦鹃,inat-277734459,inat,https://www.inaturalist.org/observations/277734459,wsowls,https://creativecommons.org/licenses/by-nc/4.0/,0
+data/05_program_search/v3/full/2223999.wav,Light-vented Bulbul,白头鹎,inat-413746452,inat,https://www.inaturalist.org/observations/413746452,b3x88xjwrdusjs9,https://creativecommons.org/licenses/by-sa/4.0/,0
+data/05_program_search/v3/full/1810214.wav,Collared Finchbill,领雀嘴鹎,inat-343477462,inat,https://www.inaturalist.org/observations/343477462,sunjiao,https://creativecommons.org/licenses/by/4.0/,0
+data/05_program_search/v3/full/1992396.wav,Oriental Greenfinch,金翅雀,inat-366982271,inat,https://www.inaturalist.org/observations/366982271,jrcui,https://creativecommons.org/licenses/by-nc/4.0/,0
+data/05_program_search/v3/full/2063291.wav,Common Tailorbird,长尾缝叶莺,inat-379556500,inat,https://www.inaturalist.org/observations/379556500,leotou,https://creativecommons.org/licenses/by-nc/4.0/,0
+data/05_program_search/v3/full/1805038.wav,Common Tailorbird,长尾缝叶莺,inat-342857868,inat,https://www.inaturalist.org/observations/342857868,hc-mctang,https://creativecommons.org/licenses/by-nc/4.0/,0
+data/05_program_search/v3/full/1767485.wav,Oriental Magpie-Robin,鹊鸲,inat-338272769,inat,https://www.inaturalist.org/observations/338272769,hc-mctang,https://creativecommons.org/licenses/by-nc/4.0/,0
+data/05_program_search/v3/full/1932445.wav,Black-naped Oriole,黑枕黄鹂,inat-359150410,inat,https://www.inaturalist.org/observations/359150410,xunbaixun,https://creativecommons.org/licenses/by-nc/4.0/,0
+data/05_program_search/v3/full/2011733.wav,Asian Koel,噪鹃,inat-369982800,inat,https://www.inaturalist.org/observations/369982800,zhangnuan,https://creativecommons.org/licenses/by-nc/4.0/,0
+data/05_program_search/v3/full/1233854.wav,Yellow-billed Grosbeak,黑尾蜡嘴雀,inat-248263024,inat,https://www.inaturalist.org/observations/248263024,zinogre,https://creativecommons.org/licenses/by/4.0/,0
+data/05_program_search/v3/full/1731211.wav,Carrion Crow,小嘴乌鸦,inat-333246147,inat,https://www.inaturalist.org/observations/333246147,sala_mandur_luvr,https://creativecommons.org/licenses/by-nc/4.0/,0
+data/05_program_search/v3/full/1220672.wav,Large-billed Crow,大嘴乌鸦,inat-245033949,inat,https://www.inaturalist.org/observations/245033949,castle_pendragon,https://creativecommons.org/licenses/by-nc/4.0/,0
+data/05_program_search/v3/full/2226820.wav,Great Spotted Woodpecker,大斑啄木鸟,inat-411570986,inat,https://www.inaturalist.org/observations/411570986,campbellfmh,https://creativecommons.org/licenses/by-nc/4.0/,0
+data/05_program_search/v3/full/1660333.wav,Great Spotted Woodpecker,大斑啄木鸟,inat-319321417,inat,https://www.inaturalist.org/observations/319321417,xunbaixun,https://creativecommons.org/licenses/by-nc/4.0/,0
+data/05_program_search/v3/full/2213121.wav,Dusky Warbler,褐柳莺,inat-411561349,inat,https://www.inaturalist.org/observations/411561349,redpandacat,https://creativecommons.org/licenses/by-nc-sa/4.0/,0
+data/05_program_search/v3/full/1704081.wav,Carrion Crow,小嘴乌鸦,inat-328541854,inat,https://www.inaturalist.org/observations/328541854,cynodon,https://creativecommons.org/licenses/by/4.0/,0
+data/05_program_search/v3/full/2231154.wav,Brownish-flanked Bush Warbler,强脚树莺,inat-415062185,inat,https://www.inaturalist.org/observations/415062185,hugo-sun,https://creativecommons.org/licenses/by-nc/4.0/,0
+data/05_program_search/v3/full/1609332.wav,Plain Prinia,纯色山鹪莺,inat-307516853,inat,https://www.inaturalist.org/observations/307516853,hsieh_will,https://creativecommons.org/licenses/by-nc/4.0/,0
+data/05_program_search/v3/full/584449.wav,Crested Myna,八哥,inat-146510966,inat,https://www.inaturalist.org/observations/146510966,skystargazer,https://creativecommons.org/licenses/by-nc/4.0/,0
+data/05_program_search/v3/full/1791391.wav,Zitting Cisticola,棕扇尾莺,inat-341249288,inat,https://www.inaturalist.org/observations/341249288,donredstart,https://creativecommons.org/licenses/by-nc/4.0/,0
+data/05_program_search/v3/full/2181440.wav,Oriental Turtle-Dove,山斑鸠,inat-405158018,inat,https://www.inaturalist.org/observations/405158018,kolong,https://creativecommons.org/licenses/by-nc/4.0/,0
+data/05_program_search/v3/full/281630.wav,Plain Prinia,纯色山鹪莺,inat-88495732,inat,https://www.inaturalist.org/observations/88495732,redpandacat,https://creativecommons.org/licenses/by-nc-sa/4.0/,0
+data/05_program_search/v3/full/1412130.wav,Daurian Redstart,北红尾鸲,inat-274662379,inat,https://www.inaturalist.org/observations/274662379,amuro33,https://creativecommons.org/licenses/by-nc/4.0/,0
+data/05_program_search/v3/full/2243777.wav,Long-tailed Shrike,棕背伯劳,inat-417411541,inat,https://www.inaturalist.org/observations/417411541,richardlitt,https://creativecommons.org/licenses/by/4.0/,0
+data/05_program_search/v3/full/1661375.wav,Eurasian Moorhen,黑水鸡,inat-319525935,inat,https://www.inaturalist.org/observations/319525935,jxxzlip,https://creativecommons.org/licenses/by-nc/4.0/,0
+data/05_program_search/v3/full/1158174.wav,Large-billed Crow,大嘴乌鸦,inat-235002796,inat,https://www.inaturalist.org/observations/235002796,teamvalor786succulentsandcacti,https://creativecommons.org/licenses/by/4.0/,0
+data/05_program_search/v3/full/1713878.wav,Plain Prinia,纯色山鹪莺,inat-330447237,inat,https://www.inaturalist.org/observations/330447237,marie_engelien,https://creativecommons.org/licenses/by-nc/4.0/,0
+data/05_program_search/v3/full/1142911.wav,Asian Barred Owlet,斑头鸺鹠,inat-231560740,inat,https://www.inaturalist.org/observations/231560740,niczeal,https://creativecommons.org/licenses/by-nc/4.0/,0
+data/05_program_search/v3/full/2076921.wav,Red-whiskered Bulbul,红耳鹎,inat-382532517,inat,https://www.inaturalist.org/observations/382532517,skystargazer,https://creativecommons.org/licenses/by-nc/4.0/,0
+data/05_program_search/v3/full/1437322.wav,Collared Finchbill,领雀嘴鹎,inat-278056196,inat,https://www.inaturalist.org/observations/278056196,smalltown_huang,https://creativecommons.org/licenses/by-nc/4.0/,0
+data/05_program_search/v3/full/1601504.wav,Long-tailed Shrike,棕背伯劳,inat-305666854,inat,https://www.inaturalist.org/observations/305666854,wresy,https://creativecommons.org/licenses/by-nc/4.0/,0
+data/05_program_search/v3/full/2002994.wav,White-cheeked Starling,灰椋鸟,inat-368597689,inat,https://www.inaturalist.org/observations/368597689,alinehorikawa,https://creativecommons.org/licenses/by-nc/4.0/,0
+data/05_program_search/v3/full/1948143.wav,Red-billed Leiothrix,红嘴相思鸟,inat-359502784,inat,https://www.inaturalist.org/observations/359502784,smalltown_huang,https://creativecommons.org/licenses/by-nc/4.0/,0
+data/05_program_search/v3/full/1192668.wav,Carrion Crow,小嘴乌鸦,inat-239685542,inat,https://www.inaturalist.org/observations/239685542,amkramer,https://creativecommons.org/licenses/by/4.0/,0
+data/05_program_search/v3/full/887514.wav,Eurasian Nuthatch,普通䴓,inat-197210216,inat,https://www.inaturalist.org/observations/197210216,dpom,https://creativecommons.org/licenses/by-nc/4.0/,0
+data/05_program_search/v3/full/221676.wav,Zitting Cisticola,棕扇尾莺,inat-78828045,inat,https://www.inaturalist.org/observations/78828045,zinogre,https://creativecommons.org/licenses/by/4.0/,0
+data/05_program_search/v3/full/2256318.wav,Carrion Crow,小嘴乌鸦,inat-419492891,inat,https://www.inaturalist.org/observations/419492891,turdus_exuviae,https://creativecommons.org/publicdomain/zero/1.0/,0
+data/05_program_search/v3/full/1306042.wav,Asian Barred Owlet,斑头鸺鹠,inat-261524130,inat,https://www.inaturalist.org/observations/261524130,amarzee,https://creativecommons.org/licenses/by-nc/4.0/,0
+data/05_program_search/v3/full/1509679.wav,Black-naped Oriole,黑枕黄鹂,inat-287501883,inat,https://www.inaturalist.org/observations/287501883,amarzee,https://creativecommons.org/licenses/by-nc/4.0/,0
+data/05_program_search/v3/full/1047963.wav,Collared Finchbill,领雀嘴鹎,inat-216910311,inat,https://www.inaturalist.org/observations/216910311,easy_to_distinguish,https://creativecommons.org/licenses/by-nc/4.0/,0
+data/05_program_search/v3/full/1987118.wav,Black-naped Oriole,黑枕黄鹂,inat-366283050,inat,https://www.inaturalist.org/observations/366283050,renko30830,https://creativecommons.org/licenses/by-nc-sa/4.0/,0
+data/05_program_search/v3/full/2043292.wav,Yellow-billed Grosbeak,黑尾蜡嘴雀,inat-375425907,inat,https://www.inaturalist.org/observations/375425907,ejgejg,https://creativecommons.org/licenses/by-nc/4.0/,0
+data/05_program_search/v3/full/1992434.wav,Oriental Turtle-Dove,山斑鸠,inat-366987095,inat,https://www.inaturalist.org/observations/366987095,hugo-sun,https://creativecommons.org/licenses/by-nc/4.0/,0
+data/05_program_search/v3/full/2226863.wav,Red-billed Blue-Magpie,红嘴蓝鹊,inat-411571230,inat,https://www.inaturalist.org/observations/411571230,campbellfmh,https://creativecommons.org/licenses/by-nc/4.0/,0
+data/05_program_search/v3/full/2076532.wav,Indian Cuckoo,四声杜鹃,inat-382444993,inat,https://www.inaturalist.org/observations/382444993,yanshuotinzgo,https://creativecommons.org/licenses/by-nc/4.0/,0
+data/05_program_search/v3/full/1475312.wav,Chinese Blackbird,乌鸫,inat-282815026,inat,https://www.inaturalist.org/observations/282815026,amarzee,https://creativecommons.org/licenses/by-nc/4.0/,0
+data/05_program_search/v3/full/1943335.wav,Dusky Warbler,褐柳莺,inat-360531792,inat,https://www.inaturalist.org/observations/360531792,guanmushan,https://creativecommons.org/licenses/by-nc/4.0/,0
+data/05_program_search/v3/full/1332694.wav,Eurasian Tree Sparrow,树麻雀,inat-265149333,inat,https://www.inaturalist.org/observations/265149333,skystargazer,https://creativecommons.org/licenses/by-nc/4.0/,0
+data/05_program_search/v3/full/1663391.wav,Red-whiskered Bulbul,红耳鹎,inat-319957934,inat,https://www.inaturalist.org/observations/319957934,guanmushan,https://creativecommons.org/licenses/by-nc/4.0/,0
+data/05_program_search/v3/full/1156746.wav,Red-whiskered Bulbul,红耳鹎,inat-234665633,inat,https://www.inaturalist.org/observations/234665633,onlythe,https://creativecommons.org/licenses/by-nc/4.0/,0
+data/05_program_search/v3/full/2245763.wav,Swinhoe's White-eye,暗绿绣眼鸟,inat-417784531,inat,https://www.inaturalist.org/observations/417784531,richardlitt,https://creativecommons.org/licenses/by/4.0/,0
+data/05_program_search/v3/full/2116580.wav,Oriental Turtle-Dove,山斑鸠,inat-390738546,inat,https://www.inaturalist.org/observations/390738546,averyf_,https://creativecommons.org/licenses/by-nc/4.0/,0
+data/05_program_search/v3/full/2034495.wav,Indian Cuckoo,四声杜鹃,inat-373884330,inat,https://www.inaturalist.org/observations/373884330,hugo-sun,https://creativecommons.org/licenses/by-nc/4.0/,0
+data/05_program_search/v3/full/1971831.wav,Asian Koel,噪鹃,inat-364205854,inat,https://www.inaturalist.org/observations/364205854,xunjie_xi,https://creativecommons.org/licenses/by-nc/4.0/,0
+data/05_program_search/v3/full/1526183.wav,Chinese Blackbird,乌鸫,inat-290018735,inat,https://www.inaturalist.org/observations/290018735,belvedere04,https://creativecommons.org/licenses/by-nc/4.0/,0
+data/05_program_search/v3/full/1969191.wav,Zitting Cisticola,棕扇尾莺,inat-363882572,inat,https://www.inaturalist.org/observations/363882572,hsieh_will,https://creativecommons.org/licenses/by-nc/4.0/,0
+data/05_program_search/v3/full/780462.wav,Black Drongo,黑卷尾,inat-175500295,inat,https://www.inaturalist.org/observations/175500295,chchencc,https://creativecommons.org/licenses/by-nc/4.0/,0
+data/05_program_search/v3/full/1684321.wav,Red-billed Blue-Magpie,红嘴蓝鹊,inat-324470866,inat,https://www.inaturalist.org/observations/324470866,lynxisme,https://creativecommons.org/licenses/by/4.0/,0
+data/05_program_search/v3/full/1526479.wav,Zitting Cisticola,棕扇尾莺,inat-290055049,inat,https://www.inaturalist.org/observations/290055049,guanmushan,https://creativecommons.org/licenses/by-nc/4.0/,0
+data/05_program_search/v3/full/887231.wav,Crested Myna,八哥,inat-198037631,inat,https://www.inaturalist.org/observations/198037631,islander_iskander,https://creativecommons.org/licenses/by-nc/4.0/,0
+data/05_program_search/v3/full/604652.wav,White Wagtail,白鹡鸰,inat-149707663,inat,https://www.inaturalist.org/observations/149707663,xiaodou,https://creativecommons.org/licenses/by-nc/4.0/,0
+data/05_program_search/v3/full/2256625.wav,Crested Myna,八哥,inat-419542294,inat,https://www.inaturalist.org/observations/419542294,redpandacat,https://creativecommons.org/licenses/by-nc-sa/4.0/,0
+data/05_program_search/v3/full/1638598.wav,Plain Prinia,纯色山鹪莺,inat-314363605,inat,https://www.inaturalist.org/observations/314363605,guanmushan,https://creativecommons.org/licenses/by-nc/4.0/,0
+data/05_program_search/v3/full/1526721.wav,Chinese Blackbird,乌鸫,inat-290102112,inat,https://www.inaturalist.org/observations/290102112,tinpa,https://creativecommons.org/licenses/by/4.0/,0
+data/05_program_search/v3/full/1491173.wav,Chinese Blackbird,乌鸫,inat-285004987,inat,https://www.inaturalist.org/observations/285004987,lynxisme,https://creativecommons.org/licenses/by/4.0/,0
+data/05_program_search/v3/full/1998659.wav,White-cheeked Starling,灰椋鸟,inat-367955738,inat,https://www.inaturalist.org/observations/367955738,ko2450,https://creativecommons.org/licenses/by-nc/4.0/,0
+data/05_program_search/v3/full/2002348.wav,Red-billed Blue-Magpie,红嘴蓝鹊,inat-368521080,inat,https://www.inaturalist.org/observations/368521080,zangchen,https://creativecommons.org/licenses/by-nc/4.0/,0
+data/05_program_search/v3/full/1475504.wav,Oriental Greenfinch,金翅雀,inat-282838176,inat,https://www.inaturalist.org/observations/282838176,potinred,https://creativecommons.org/licenses/by-nc/4.0/,0
+data/05_program_search/v3/full/1570471.wav,White-cheeked Starling,灰椋鸟,inat-298382085,inat,https://www.inaturalist.org/observations/298382085,maximion,https://creativecommons.org/licenses/by-nc/4.0/,0
+data/05_program_search/v3/full/1971813.wav,Lesser Coucal,小鸦鹃,inat-364203047,inat,https://www.inaturalist.org/observations/364203047,xunjie_xi,https://creativecommons.org/licenses/by-nc/4.0/,0
+data/05_program_search/v3/full/2115368.wav,White-cheeked Starling,灰椋鸟,inat-390496804,inat,https://www.inaturalist.org/observations/390496804,benjiface,https://creativecommons.org/licenses/by-nc/4.0/,0
+data/05_program_search/v3/full/1718862.wav,Hooded Crane,白头鹤,inat-331184735,inat,https://www.inaturalist.org/observations/331184735,hamsambly,https://creativecommons.org/licenses/by/4.0/,0
+data/05_program_search/v3/full/1066855.wav,Little Grebe,小䴙䴘,inat-219061745,inat,https://www.inaturalist.org/observations/219061745,redthird,https://creativecommons.org/licenses/by-nc/4.0/,0
+data/05_program_search/v3/full/457974.wav,Brown-breasted Bulbul,黄臀鹎,inat-119697250,inat,https://www.inaturalist.org/observations/119697250,xiaodou,https://creativecommons.org/licenses/by-nc/4.0/,0

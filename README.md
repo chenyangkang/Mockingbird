@@ -6,6 +6,27 @@ The current research library has **197 species and 3,083 overlapping windows fro
 
 [字音、哼唱和滑窗测试](resources/SLIDING_SEARCH.md) · [Earlier worldwide search and China results](resources/GLOBAL_SEARCH.md) · [Original benchmarks](resources/RESULTS.md) · [Public data audit](resources/PUBLIC_AUDIO.md)
 
+## Independent rule-based experiment
+
+This branch includes a second app that compares timing, repetition and pitch direction. It runs without PyTorch, BirdNET or a model service. The public recording list was previously screened with BirdNET. In the 197-species human test the rules placed the right species first on 11/100 trials, compared with 30/100 in the original sliding search. See [规则筛选与测试结果](resources/PROGRAM_SEARCH.md) for the experiments and limitations.
+
+For a new checkout, use Python 3.11 and curl. These steps download public source audio for local use. They skip the earlier neural training and inference stages.
+
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements-program.txt
+export PYTHONPATH="$PWD/src"
+python scripts/00_setup/prepare_birdvox.py
+python scripts/00_setup/fetch_imitation_audio.py dev
+python scripts/00_setup/fetch_gallery.py
+python scripts/03_global_search/collect.py
+python scripts/05_program_search/build_index.py
+streamlit run program_app.py --server.address 127.0.0.1 --server.port 8502
+```
+
+If `data/05_program_search/v3/recognizer.npz` is already present, run only the last command in the environment. The optional practice player uses separate recordings from the full research workflow. The rule matcher compares whole phrases. The original sliding search remains available through `streamlit_app.py`.
+
 ## Use the fitted local app
 
 From the project folder with the research environment and data installed, run
