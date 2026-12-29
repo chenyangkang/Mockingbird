@@ -1,4 +1,5 @@
 """Check the published BirdVox sample and export paired WAV files locally."""
+import argparse
 import hashlib
 from pathlib import Path
 import subprocess
@@ -16,7 +17,8 @@ CHECKSUMS = {
 }
 
 
-def main():
+def main(stimuli_only=False):
+    keys = ('stimulus',) if stimuli_only else ('imitation', 'stimulus')
     DATA.mkdir(parents=True, exist_ok=True)
     for name, expected in CHECKSUMS.items():
         path = DATA/name
@@ -36,10 +38,12 @@ def main():
             sid = value(table, "stimulusID", i)
             assert value(table, "participant", i) == 0
             assert str(value(table, "xcID", i)) == catalog["refs"][sid-1]["group"]
-            for key in ("imitation", "stimulus"):
+            for key in keys:
                 path = DATA/"birdvox"/f"{key}_{sid:03}.wav"
                 sf.write(path, value(table, key+"Audio", i), value(table, "fs", i), subtype="FLOAT")
 
 
 if __name__ == "__main__":
-    main()
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--stimuli-only", action="store_true", help="Export bird sounds only")
+    main(parser.parse_args().stimuli_only)

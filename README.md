@@ -6,26 +6,29 @@ The current research library has **197 species and 3,083 overlapping windows fro
 
 [字音、哼唱和滑窗测试](resources/SLIDING_SEARCH.md) · [Earlier worldwide search and China results](resources/GLOBAL_SEARCH.md) · [Original benchmarks](resources/RESULTS.md) · [Public data audit](resources/PUBLIC_AUDIO.md)
 
-## Independent rule-based experiment
+## Search by simulating human imitation
 
-This branch includes a second app that compares timing, repetition and pitch direction. It runs without PyTorch, BirdNET or a model service. The public recording list was previously screened with BirdNET. In the 197-species human test the rules placed the right species first on 11/100 trials, compared with 30/100 in the original sliding search. See [规则筛选与测试结果](resources/PROGRAM_SEARCH.md) for the experiments and limitations.
+**Can a bird join the search before anyone has imitated it?** This branch builds a non-neural search program from bird sounds alone. It models how a person might merge fast notes, pick out accents or repeat a short phrase. Try the same sound as “滴嘎咕”, a hum or a whistle. The program compares timing and relative pitch without transcribing syllables.
 
-For a new checkout, use Python 3.11 and curl. These steps download public source audio for local use. They skip the earlier neural training and inference stages.
+[人模仿鸟叫时会保留什么](resources/IMITATION_MECHANISM.md) describes the assumptions, feature search and tests. This is an experimental app. In a 197-species test with one performer, the simulated patterns ranked the correct species first 7 times in 100. The [earlier four-feature program](resources/PROGRAM_SEARCH.md) got 11 and the original app got 30. The regional tests use simulated human sounds.
+
+For a new checkout, use Python 3.11 and curl. These commands restore public recordings for local research. The BirdVox archive bundles both sides of the experiment. Only bird stimuli are exported below. The pinned list of recordings used earlier BirdNET screening. Building this index and searching it require no neural model or online inference.
 
 ```bash
 python3 -m venv .venv
 source .venv/bin/activate
 python -m pip install -r requirements-program.txt
 export PYTHONPATH="$PWD/src"
-python scripts/00_setup/prepare_birdvox.py
-python scripts/00_setup/fetch_imitation_audio.py dev
+python scripts/00_setup/prepare_birdvox.py --stimuli-only
 python scripts/00_setup/fetch_gallery.py
 python scripts/03_global_search/collect.py
-python scripts/05_program_search/build_index.py
+python scripts/06_imitation_mechanism/build.py
 streamlit run program_app.py --server.address 127.0.0.1 --server.port 8502
 ```
 
-If `data/05_program_search/v3/recognizer.npz` is already present, run only the last command in the environment. The optional practice player uses separate recordings from the full research workflow. The rule matcher compares whole phrases. The original sliding search remains available through `streamlit_app.py`.
+If `data/06_imitation_mechanism/v1/patterns.npz` and the audio files are present, run only the last command in the environment. Choose a search range, then record or upload up to 120 seconds. Results show the closest reference interval and the matching imitation pattern. A practice player appears if the separate regional test files are present.
+
+To compare the earlier four-feature program on the same input, run `python scripts/00_setup/fetch_imitation_audio.py dev` and `python scripts/05_program_search/build_index.py` in the same environment. Restart the app and use **识别方法**. This optional version uses human examples for calibration. The original application remains available below.
 
 ## Use the fitted local app
 

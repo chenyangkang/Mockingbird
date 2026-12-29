@@ -3,11 +3,10 @@
 import hashlib
 import sys
 import numpy as np
-import soundfile as sf
 
 from library import ROOT, rows, read_audio
 from calibrate_rules import surrogate
-from mockingbird.retrieval import RATE
+from mockingbird.field_files import unpack
 from mockingbird.sound_rules import traits, stack, votes
 from mockingbird.rule_matcher import INDEX, KEYS
 
@@ -15,22 +14,6 @@ sys.path.insert(0, str(ROOT / "scripts/02_retrieval"))
 sys.path.insert(0, str(ROOT / "scripts/03_global_search"))
 from catalog import paired
 from collect import location
-
-
-def unpack(item, dest):
-    import av
-
-    src = location(item)
-    if hashlib.sha256(src.read_bytes()).hexdigest() != item["sha256"]:
-        raise ValueError(f"Source changed: {src.name}")
-    converter = av.AudioResampler(format="flt", layout="mono", rate=RATE)
-    chunks = []
-    with av.open(str(src), options={"protocol_whitelist": "file"}) as media:
-        for frame in media.decode(audio=0):
-            chunks.extend(f.to_ndarray().ravel() for f in converter.resample(frame))
-        chunks.extend(f.to_ndarray().ravel() for f in converter.resample(None))
-    dest.parent.mkdir(exist_ok=True, parents=True)
-    sf.write(dest, np.concatenate(chunks), RATE, subtype="FLOAT")
 
 
 def build():
@@ -45,7 +28,8 @@ def build():
     for i, r in enumerate(metadata):
         path = ROOT / r["audio"]
         if r["corpus"] == "inat":
-            unpack(asia[r["group"].removeprefix("inat-")], path)
+            item = asia[r["group"].removeprefix("inat-")]
+            unpack(item, path, location(item))
         x = read_audio(path)
         ref.append(traits(x, False))
         if r["control"] == "1":
