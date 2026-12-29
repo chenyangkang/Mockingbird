@@ -11,7 +11,7 @@ import soundfile as sf
 import streamlit as st
 
 sys.path.insert(0, str(Path(__file__).resolve().parent / "src"))
-from mockingbird import imitation
+from mockingbird import imitation, timbre
 from mockingbird.retrieval import resample
 from mockingbird.rule_matcher import ROOT, INDEX, load_index, match
 from mockingbird.transfer import COMMON
@@ -21,6 +21,8 @@ st.set_page_config(page_title="Mockingbird · 规则识别", layout="centered")
 
 @st.cache_resource
 def gallery(index, stamp):
+    if index == timbre.INDEX:
+        return timbre.extend(load_index())
     return imitation.load() if index == imitation.INDEX else load_index()
 
 
@@ -49,16 +51,25 @@ def listen():
 def main():
     st.title("Mockingbird · 规则识别")
     methods = {"模拟人怎样学鸟叫": imitation.INDEX, "直接比较四项声音特征": INDEX}
+    if INDEX.is_file():
+        methods["四项特征＋音色（实验）"] = timbre.INDEX
     available = [k for k, path in methods.items() if path.is_file()]
     if not available:
         st.info("本地还没有参考库。请按 README 的步骤下载公开录音并生成索引。")
         return
     method = st.selectbox("识别方法", available) if len(available) > 1 else available[0]
     index = methods[method]
-    bank = gallery(index, index.stat().st_mtime_ns)
+    files = (index, INDEX) if index == timbre.INDEX else (index,)
+    try:
+        bank = gallery(index, tuple(p.stat().st_mtime_ns for p in files))
+    except (OSError, ValueError) as exc:
+        st.error(f"无法读取参考库。{exc}")
+        return
     simulate = index == imitation.INDEX
     if simulate:
         st.caption("程序先把每句鸟叫简化成几种人可能模仿的节奏和音调，再和你的录音比较。")
+    elif index == timbre.INDEX:
+        st.caption("额外比较每一声的起音、粗糙程度和高低频分布。录一次就能切换方法比较。")
     else:
         st.caption("用整段录音比较停顿、节奏、重复速度和音高走向。")
     scopes = {
@@ -72,9 +83,11 @@ def main():
     region = st.radio("搜索范围", list(choices), horizontal=True)
     listen()
     st.write("用任意字音、哼唱或口哨模仿一句，尽量保留停顿和音调起伏。")
-    clip = st.audio_input("录制模仿声")
+    clip = st.audio_input("录制模仿声", key="imitation_clip")
     if clip is None:
-        clip = st.file_uploader("上传录音（最长 120 秒）", type=["wav", "ogg", "mp3", "flac"])
+        clip = st.file_uploader(
+            "上传录音（最长 120 秒）", type=["wav", "ogg", "mp3", "flac"], key="imitation_upload"
+        )
     if clip is None:
         return
     try:

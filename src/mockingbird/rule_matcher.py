@@ -1,9 +1,10 @@
-"""Run the four selected acoustic comparisons, with no model runtime."""
+"""Run the four acoustic comparisons and optionally add timbre votes."""
 
 from pathlib import Path
 
 import numpy as np
 
+from . import timbre
 from .sound_rules import traits, votes, order
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -23,6 +24,11 @@ def match(wave, bank, candidates=None, exclude=None):
     """Rank whole phrases. The scores express similarity relative to other queries."""
     q = traits(wave, imitation=True)
     adjusted = votes(q, bank, KEYS) - bank["bias"]
+    names = NAMES
+    if "timbre" in bank:
+        extra = timbre.compare(timbre.profile(wave), bank)
+        adjusted = np.column_stack([adjusted, extra])
+        names = NAMES + timbre.NAMES
     allowed = np.ones(len(bank["label"]), bool)
     if candidates is not None:
         allowed &= np.isin(bank["label"], list(candidates))
@@ -33,5 +39,5 @@ def match(wave, bank, candidates=None, exclude=None):
         row = {
             k: str(bank[k][i]) for k in ("label", "zh", "audio", "author", "source", "license", "group")
         }
-        row["contributions"] = dict(zip(NAMES, adjusted[i].tolist()))
+        row["contributions"] = dict(zip(names, adjusted[i].tolist()))
         yield row

@@ -30,6 +30,8 @@ If `data/06_imitation_mechanism/v1/patterns.npz` and the audio files are present
 
 To compare the earlier four-feature program on the same input, run `python scripts/00_setup/fetch_imitation_audio.py dev` and `python scripts/05_program_search/build_index.py` in the same environment. Restart the app and use **识别方法**. This optional version uses human examples for calibration. The original application remains available below.
 
+With the four-feature index in place, run `python scripts/00_setup/fetch_imitation_audio.py vis fg` and `python scripts/08_timbre/build_timbre.py` to try **四项特征＋音色（实验）** on the same clip. The extra cues helped with broad sound categories. They did not improve first-place species identification on BirdVox. See [音色实验与真人对照](resources/TIMBRE.md).
+
 ## Use the fitted local app
 
 From the project folder with the research environment and data installed, run
